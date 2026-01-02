@@ -1,4 +1,4 @@
-# 🎓 AEMIA - Site Web Officiel
+# 🎓 AEMIA - Site Web
 
 > Association des Étudiants en Mathématiques et Informatique d'Antananarivo
 
@@ -465,4 +465,4 @@ Merci aux créateurs de Vue.js, Tailwind CSS, Supabase, et toutes les bibliothè
 
 **Fait avec ❤️ par l'AEMIA pour les générations futures**
 
-*Dernière mise à jour : Décembre 2024*
+*Dernière mise à jour : Decembre 2025*
