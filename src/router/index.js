@@ -9,72 +9,96 @@ const router = createRouter({
       name: 'home',
       component: () => import('../views/HomeView.vue'),
       meta: {
-        title: 'Accueil - AEMIA'
-      }
+        title: 'Accueil - AEMIA',
+      },
     },
     {
       path: '/a-propos',
       name: 'about',
       component: () => import('../views/AboutView.vue'),
       meta: {
-        title: 'À propos - AEMIA'
-      }
+        title: 'À propos - AEMIA',
+      },
     },
     {
       path: '/activites',
       name: 'activities',
       component: () => import('../views/ActivitiesView.vue'),
       meta: {
-        title: 'Activités - AEMIA'
-      }
+        title: 'Activités - AEMIA',
+      },
     },
     {
       path: '/ressources',
       name: 'resources',
       component: () => import('../views/ResourcesView.vue'),
       meta: {
-        title: 'Ressources - AEMIA'
-      }
+        title: 'Ressources - AEMIA',
+      },
+    },
+    {
+      path: '/ressources/L1',
+      name: 'L1',
+      component: () => import('../views/L1.vue'),
+      meta: {
+        title: 'Ressources L1 - AEMIA',
+      },
+    },
+    {
+      path: '/ressources/L2',
+      name: 'L2',
+      component: () => import('../views/L2.vue'),
+      meta: {
+        title: 'Ressources L2 - AEMIA',
+      },
+    },
+    {
+      path: '/ressources/L3',
+      name: 'L3',
+      component: () => import('../views/L3.vue'),
+      meta: {
+        title: 'Ressources L3 - AEMIA',
+      },
     },
     {
       path: '/blog',
       name: 'blog',
       component: () => import('../views/BlogView.vue'),
       meta: {
-        title: 'Blog - AEMIA'
-      }
+        title: 'Blog - AEMIA',
+      },
     },
     {
       path: '/blog/:slug',
       name: 'blog-post',
       component: () => import('../views/BlogPostView.vue'),
       meta: {
-        title: 'Article - AEMIA'
-      }
+        title: 'Article - AEMIA',
+      },
     },
     {
       path: '/contact',
       name: 'contact',
       component: () => import('../views/ContactView.vue'),
       meta: {
-        title: 'Contact - AEMIA'
-      }
+        title: 'Contact - AEMIA',
+      },
     },
     {
       path: '/conditions',
       name: 'terms',
       component: () => import('../views/TermsView.vue'),
       meta: {
-        title: 'Conditions d\'utilisation - AEMIA'
-      }
+        title: "Conditions d'utilisation - AEMIA",
+      },
     },
     {
       path: '/confidentialite',
       name: 'privacy',
       component: () => import('../views/PrivacyView.vue'),
       meta: {
-        title: 'Politique de confidentialité - AEMIA'
-      }
+        title: 'Politique de confidentialité - AEMIA',
+      },
     },
     // Admin Routes
     {
@@ -84,18 +108,18 @@ const router = createRouter({
       meta: {
         title: 'Admin - AEMIA',
         requiresAuth: true,
-        requiresAdmin: true
-      }
+        requiresAdmin: true,
+      },
     },
     {
       path: '/admin/requests',
       name: 'admin-requests',
       component: () => import('../views/admin/MembershipRequestsView.vue'),
       meta: {
-        title: 'Demandes d\'inscription - Admin',
+        title: "Demandes d'inscription - Admin",
         requiresAuth: true,
-        requiresAdmin: true
-      }
+        requiresAdmin: true,
+      },
     },
     {
       path: '/admin/users',
@@ -104,8 +128,8 @@ const router = createRouter({
       meta: {
         title: 'Gestion des Utilisateurs - Admin',
         requiresAuth: true,
-        requiresAdmin: true
-      }
+        requiresAdmin: true,
+      },
     },
     {
       path: '/admin/blog',
@@ -114,8 +138,8 @@ const router = createRouter({
       meta: {
         title: 'Gestion du Blog - Admin',
         requiresAuth: true,
-        requiresAdmin: true
-      }
+        requiresAdmin: true,
+      },
     },
     {
       path: '/admin/blog/:id',
@@ -124,16 +148,16 @@ const router = createRouter({
       meta: {
         title: 'Éditeur - Admin',
         requiresAuth: true,
-        requiresAdmin: true
-      }
+        requiresAdmin: true,
+      },
     },
     {
       path: '/:pathMatch(.*)*',
       name: 'not-found',
       component: () => import('../views/NotFoundView.vue'),
       meta: {
-        title: 'Page non trouvée - AEMIA'
-      }
+        title: 'Page non trouvée - AEMIA',
+      },
     },
     {
       path: '/admin/messages',
@@ -142,9 +166,9 @@ const router = createRouter({
       meta: {
         title: 'Messages - Admin',
         requiresAuth: true,
-        requiresAdmin: true
-      }
-    }
+        requiresAdmin: true,
+      },
+    },
   ],
   scrollBehavior(to, from, savedPosition) {
     if (savedPosition) {
@@ -152,30 +176,30 @@ const router = createRouter({
     } else {
       return { top: 0, behavior: 'smooth' }
     }
-  }
+  },
 })
 
 // Mettre à jour le titre de la page
 router.beforeEach((to, from, next) => {
   document.title = to.meta.title || 'AEMIA'
-  
+
   // Protection des routes admin
   if (to.meta.requiresAuth) {
     const authStore = useAuthStore()
-    
+
     if (!authStore.isAuthenticated) {
       // Rediriger vers l'accueil si pas connecté
       next({ name: 'home' })
       return
     }
-    
+
     if (to.meta.requiresAdmin && !authStore.isAdmin) {
       // Rediriger vers l'accueil si pas admin
       next({ name: 'home' })
       return
     }
   }
-  
+
   next()
 })
 
