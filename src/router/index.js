@@ -28,6 +28,14 @@ const router = createRouter({
         title: 'Activités - AEMIA',
       },
     },
+    { 
+      path: '/activites/:id',
+      name: 'activity',
+      component: () => import('../views/ActivityDetail.vue'),
+      meta: {
+        title: 'Activités - AEMIA',
+      },
+    },
     {
       path: '/ressources',
       name: 'resources',

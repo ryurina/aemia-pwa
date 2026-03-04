@@ -31,7 +31,7 @@ const navLinks = [
   { name: 'À propos', path: '/a-propos' },
   { name: 'Activités', path: '/activites' },
   { name: 'Ressources', path: '/ressources' },
-  { name: 'Blog', path: '/blog' },
+  // { name: 'Blog', path: '/blog' }, // TODO: décommenter quand le blog sera prêt
   { name: 'Contact', path: '/contact' }
 ]
 </script>
@@ -73,14 +73,16 @@ const navLinks = [
           <ThemeToggle />
 
           <!-- Auth buttons (Desktop) -->
+          <!-- TODO: décommenter quand la connexion sera activée
           <div v-if="!authStore.isAuthenticated" class="hidden md:flex items-center space-x-2">
             <button @click="openAuthModal" class="btn-outline text-sm py-2 px-4">
               Connexion
             </button>
           </div>
+          -->
 
           <!-- User menu (Desktop) -->
-          <div v-else class="hidden md:flex items-center space-x-3">
+          <div v-if="authStore.isAuthenticated" class="hidden md:flex items-center space-x-3">
             <RouterLink
               v-if="authStore.isAdmin"
               to="/admin"
@@ -157,14 +159,16 @@ const navLinks = [
             </RouterLink>
 
             <!-- Auth buttons (Mobile) -->
+            <!-- TODO: décommenter quand la connexion sera activée
             <div v-if="!authStore.isAuthenticated" class="pt-4 border-t border-border">
               <button @click="openAuthModal(); closeMenu()" class="btn-primary w-full">
                 Connexion
               </button>
             </div>
+            -->
 
             <!-- User info (Mobile) -->
-            <div v-else class="pt-4 border-t border-border space-y-2">
+            <div v-if="authStore.isAuthenticated" class="pt-4 border-t border-border space-y-2">
               <RouterLink
                 v-if="authStore.isAdmin"
                 to="/admin"

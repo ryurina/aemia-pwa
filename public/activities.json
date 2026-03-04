@@ -1,0 +1,156 @@
+[
+  {
+    "id": 1,
+    "title": "Hackathon AEMIA 2024",
+    "date": "15 Janvier 2024",
+    "location": "Campus Universitaire",
+    "description": "Un hackathon de 48h pour développer des solutions innovantes aux problèmes locaux. Les équipes ont relevé des défis en développement web, IA et data science.",
+    "longDescription": "Le Hackathon AEMIA 2024 a réuni pendant 48 heures non-stop les meilleurs esprits de la mention Mathématiques et Informatique autour de défis concrets liés au développement local.\n\nLes participants, répartis en équipes de 4 à 5 personnes, ont travaillé sur des problématiques réelles soumises par des partenaires entreprises : optimisation de réseaux de distribution, outils d'aide à la décision agricole, et plateformes numériques pour PME.\n\nÀ l'issue de l'événement, trois équipes ont été primées et leurs projets ont été présentés devant un jury composé de professionnels du secteur tech à Madagascar.",
+    "coverImage": "/activities/hackathon-2024.jpg",
+    "photos": [
+      "/activities/hackathon-2024.jpg",
+      "/activities/hackathon-2024-2.jpg",
+      "/activities/hackathon-2024-3.jpg",
+      "/activities/hackathon-2024-4.jpg",
+      "/activities/hackathon-2024-5.jpg",
+      "/activities/hackathon-2024-6.jpg"
+    ],
+    "participants": 120,
+    "photoCount": 48,
+    "tags": ["Compétition", "Technologie", "Équipe"],
+    "featured": true
+  },
+  {
+    "id": 2,
+    "title": "Atelier Intelligence Artificielle",
+    "date": "20 Janvier 2024",
+    "location": "Salle B203",
+    "description": "Introduction pratique au Machine Learning et Deep Learning avec Python. Les participants ont construit leurs premiers modèles de classification.",
+    "longDescription": "L'atelier IA a offert une introduction complète et pratique aux concepts fondamentaux du Machine Learning et du Deep Learning, avec Python comme langage principal.\n\nLes participants ont pu mettre les mains dans le code dès la première heure, construisant progressivement des modèles de régression, de classification et finalement un réseau de neurones simple. Les formateurs, étudiants de Master, ont rendu les concepts accessibles avec des exemples concrets tirés de la vie quotidienne malgache.\n\nL'atelier s'est conclu par un mini-challenge de classification d'images que chaque équipe a relevé avec enthousiasme.",
+    "coverImage": "/activities/atelier-ia.jpg",
+    "photos": [
+      "/activities/atelier-ia.jpg",
+      "/activities/atelier-ia-2.jpg",
+      "/activities/atelier-ia-3.jpg",
+      "/activities/atelier-ia-4.jpg"
+    ],
+    "participants": 45,
+    "photoCount": 22,
+    "tags": ["Atelier", "IA", "Python"],
+    "featured": false
+  },
+  {
+    "id": 3,
+    "title": "Tournoi de Football Inter-Promo",
+    "date": "25 Janvier 2024",
+    "location": "Terrain Universitaire",
+    "description": "Compétition sportive amicale entre les différentes promotions de la mention. Une journée de cohésion et de camaraderie.",
+    "longDescription": "Le tournoi de football inter-promotion est devenu l'un des événements les plus attendus de l'année académique. Huit équipes représentant chaque promotion et spécialité se sont affrontées dans une atmosphère conviviale et festive.\n\nLes matchs se sont succédés toute la journée sous le soleil du campus, avec une finale palpitante remportée par l'équipe de Licence 3 PAAC. Les supporters ont animé les tribunes improvisées avec des chants et des banderoles.\n\nLa journée s'est terminée par un barbecue commun, renforçant encore les liens entre les promotions.",
+    "coverImage": "/activities/football-2024.jpg",
+    "photos": [
+      "/activities/football-2024.jpg",
+      "/activities/football-2024-2.jpg",
+      "/activities/football-2024-3.jpg",
+      "/activities/football-2024-4.jpg",
+      "/activities/football-2024-5.jpg"
+    ],
+    "participants": 80,
+    "photoCount": 65,
+    "tags": ["Sport", "Social", "Cohésion"],
+    "featured": true
+  },
+  {
+    "id": 4,
+    "title": "Conférence : Cybersécurité",
+    "date": "10 Décembre 2023",
+    "location": "Amphithéâtre A",
+    "description": "Conférence sur les enjeux de la cybersécurité à Madagascar avec des intervenants professionnels du secteur.",
+    "longDescription": "Cette conférence a rassemblé plus de 200 étudiants et professionnels autour des enjeux croissants de la cybersécurité dans le contexte malgache et africain.\n\nTrois intervenants de renom ont pris la parole : un expert en sécurité des systèmes bancaires, une chercheuse en cryptographie appliquée et un responsable IT d'une ONG internationale opérant à Madagascar.\n\nLes échanges ont porté sur les menaces actuelles (phishing, ransomware, ingénierie sociale), les bonnes pratiques de sécurité et les opportunités de carrière dans ce secteur en plein essor.",
+    "coverImage": "/activities/conference-cyber.jpg",
+    "photos": [
+      "/activities/conference-cyber.jpg",
+      "/activities/conference-cyber-2.jpg",
+      "/activities/conference-cyber-3.jpg"
+    ],
+    "participants": 200,
+    "photoCount": 30,
+    "tags": ["Conférence", "Cybersécurité", "Professionnel"],
+    "featured": false
+  },
+  {
+    "id": 5,
+    "title": "Coding Bootcamp",
+    "date": "5 Décembre 2023",
+    "location": "Laboratoire Info",
+    "description": "Bootcamp intensif de programmation web sur HTML, CSS et JavaScript. Les participants ont construit leur premier site de A à Z.",
+    "longDescription": "Le Coding Bootcamp a accueilli 60 étudiants débutants souhaitant apprendre les bases du développement web en un week-end intensif.\n\nDe HTML & CSS le premier jour à JavaScript et la manipulation du DOM le second, les participants ont progressé à travers une pédagogie par projets : chaque notion apprise était immédiatement mise en pratique dans la construction d'un site personnel.\n\nÀ la fin du bootcamp, chaque participant repartait avec un site web fonctionnel hébergé en ligne et les bases pour continuer à apprendre en autonomie.",
+    "coverImage": "/activities/bootcamp.jpg",
+    "photos": [
+      "/activities/bootcamp.jpg",
+      "/activities/bootcamp-2.jpg",
+      "/activities/bootcamp-3.jpg",
+      "/activities/bootcamp-4.jpg"
+    ],
+    "participants": 60,
+    "photoCount": 18,
+    "tags": ["Atelier", "Web", "Débutant"],
+    "featured": false
+  },
+  {
+    "id": 6,
+    "title": "Soirée de Gala AEMIA",
+    "date": "15 Novembre 2023",
+    "location": "Hôtel Colbert",
+    "description": "Soirée festive annuelle de l'association avec remise de prix, discours et moments de partage entre membres.",
+    "longDescription": "La Soirée de Gala AEMIA est l'événement phare de l'année associative. Cette édition 2023 a réuni 150 membres, anciens étudiants, enseignants et partenaires dans le cadre élégant de l'Hôtel Colbert.\n\nLa soirée a débuté par une cérémonie de remise de prix récompensant les étudiants les plus méritants de l'année : meilleur projet de fin d'année, meilleur engagement associatif, et prix du bénévolat.\n\nAprès les discours et remises de prix, la piste de danse a pris le relais pour une soirée mémorable ponctuée par la musique d'un DJ et d'un groupe live.",
+    "coverImage": "/activities/gala-2023.jpg",
+    "photos": [
+      "/activities/gala-2023.jpg",
+      "/activities/gala-2023-2.jpg",
+      "/activities/gala-2023-3.jpg",
+      "/activities/gala-2023-4.jpg",
+      "/activities/gala-2023-5.jpg",
+      "/activities/gala-2023-6.jpg"
+    ],
+    "participants": 150,
+    "photoCount": 90,
+    "tags": ["Gala", "Social", "Remise de prix"],
+    "featured": true
+  },
+  {
+    "id": 7,
+    "title": "Forum des Entreprises",
+    "date": "8 Novembre 2023",
+    "location": "Hall Principal",
+    "description": "Rencontre entre étudiants et recruteurs des entreprises tech de Madagascar. Stands, CV drop et entretiens flash.",
+    "longDescription": "Le Forum des Entreprises AEMIA a réuni pour la première fois dans le même espace une vingtaine d'entreprises tech et plus de 300 étudiants en recherche de stage ou d'emploi.\n\nLes stands des entreprises partenaires couvraient des secteurs variés : développement logiciel, data, télécommunications, conseil IT et startups locales innovantes. Des entretiens flash de 15 minutes pouvaient être réservés en ligne à l'avance.\n\nL'événement s'est clôturé par une table ronde sur le marché de l'emploi tech à Madagascar, animée par les DRH des principales entreprises participantes.",
+    "coverImage": "/activities/forum.jpg",
+    "photos": [
+      "/activities/forum.jpg",
+      "/activities/forum-2.jpg",
+      "/activities/forum-3.jpg"
+    ],
+    "participants": 320,
+    "photoCount": 55,
+    "tags": ["Emploi", "Réseau", "Entreprises"],
+    "featured": false
+  },
+  {
+    "id": 8,
+    "title": "Journée Portes Ouvertes",
+    "date": "20 Octobre 2023",
+    "location": "Campus Universitaire",
+    "description": "Présentation de la mention Mathématiques et Informatique aux lycéens et nouveaux étudiants avec ateliers de découverte.",
+    "longDescription": "La Journée Portes Ouvertes a accueilli près de 250 lycéens et leurs parents pour une découverte immersive de la mention Mathématiques et Informatique de l'Université d'Antananarivo.\n\nLes étudiants de l'AEMIA ont organisé des ateliers de découverte : initiation à la programmation en Python, démonstrations de projets étudiants, et parcours guidés des laboratoires. Les enseignants ont présenté les débouchés et le contenu des différentes spécialités.\n\nCette édition a rencontré un succès particulier avec un record d'inscriptions en ligne dans les semaines qui ont suivi.",
+    "coverImage": "/activities/portes-ouvertes.jpg",
+    "photos": [
+      "/activities/portes-ouvertes.jpg",
+      "/activities/portes-ouvertes-2.jpg",
+      "/activities/portes-ouvertes-3.jpg"
+    ],
+    "participants": 250,
+    "photoCount": 40,
+    "tags": ["Campus", "Lycéens", "Découverte"],
+    "featured": false
+  }
+]
