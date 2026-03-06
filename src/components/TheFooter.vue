@@ -40,12 +40,7 @@ const socialLinks = [
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
         <div class="lg:col-span-2">
           <div class="flex items-center space-x-3 mb-4">
-            <div
-              class="w-10 h-10 bg-primary-600 rounded-lg flex items-center justify-center text-white font-bold text-xl"
-            >
-              A
-            </div>
-            <span class="text-xl font-bold text-foreground">AEMIA</span>
+            <img src="/logo.png" alt="AEMIA" class="h-10 w-auto object-contain" />
           </div>
           <p class="text-muted-foreground text-sm mb-4 max-w-md">
             Association des Étudiants en Mathématiques et Informatique d'Antananarivo. Fondée en

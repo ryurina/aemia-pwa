@@ -46,12 +46,11 @@ const navLinks = [
           class="flex items-center space-x-3 group"
           @click="closeMenu"
         >
-          <div class="w-10 h-10 bg-primary-600 rounded-lg flex items-center justify-center text-white font-bold text-xl group-hover:bg-primary-700 transition-colors">
-            A
-          </div>
-          <span class="text-xl font-bold text-foreground hidden sm:block">
-            AEMIA
-          </span>
+          <img
+            src="/logo.png"
+            alt="AEMIA"
+            class="h-10 w-auto object-contain"
+          />
         </RouterLink>
 
         <!-- Desktop Navigation -->
