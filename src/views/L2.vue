@@ -1,158 +1,32 @@
 <script setup>
-import { ref, computed } from 'vue'
+import { ref, computed, onMounted } from 'vue'
 import { RouterLink } from 'vue-router'
 
-const data = {
-  level: 'L2',
-  semesters: [
-    {
-      id: 'S3',
-      name: 'Semestre 3',
-      subjects: [
-        {
-          id: 's3-algebre-lineaire-2',
-          name: 'Algèbre Linéaire II',
-          resources: [
-            { id: 1, title: 'Cours Algèbre Linéaire II', type: 'Cours', url: '/resources/L2/S3/algebre-lineaire-2/cours.pdf', description: 'Approfondissement de l\'algèbre linéaire.' },
-            { id: 2, title: 'TD Algèbre Linéaire II', type: 'TD', url: '/resources/L2/S3/algebre-lineaire-2/td.pdf', description: 'Travaux dirigés d\'algèbre linéaire II.' }
-          ]
-        },
-        {
-          id: 's3-topologie',
-          name: 'Topologie d\'un espace métrique — Cas de Rⁿ',
-          resources: [
-            { id: 3, title: 'Cours Topologie', type: 'Cours', url: '/resources/L2/S3/topologie/cours.pdf', description: 'Topologie d\'un espace métrique, cas de Rⁿ.' },
-            { id: 4, title: 'TD Topologie', type: 'TD', url: '/resources/L2/S3/topologie/td.pdf', description: 'Travaux dirigés de topologie.' }
-          ]
-        },
-        {
-          id: 's3-geometrie-applications',
-          name: 'Géométrie dans Rⁿ et Applications Différentiables',
-          resources: [
-            { id: 5, title: 'Cours Géométrie dans Rⁿ', type: 'Cours', url: '/resources/L2/S3/geometrie-applications/cours.pdf', description: 'Géométrie dans Rⁿ et applications différentiables.' },
-            { id: 6, title: 'TD Géométrie dans Rⁿ', type: 'TD', url: '/resources/L2/S3/geometrie-applications/td.pdf', description: 'Travaux dirigés de géométrie dans Rⁿ.' }
-          ]
-        },
-        {
-          id: 's3-proba-variables-aleatoires',
-          name: 'Probabilité et Variables Aléatoires',
-          resources: [
-            { id: 7, title: 'Cours Probabilité et Variables Aléatoires', type: 'Cours', url: '/resources/L2/S3/proba-variables-aleatoires/cours.pdf', description: 'Probabilités et variables aléatoires.' },
-            { id: 8, title: 'TD Probabilité et Variables Aléatoires', type: 'TD', url: '/resources/L2/S3/proba-variables-aleatoires/td.pdf', description: 'Exercices de probabilités et variables aléatoires.' }
-          ]
-        },
-        {
-          id: 's3-calcul-numerique-algo',
-          name: 'Introduction au Calcul Numérique et Algo',
-          resources: [
-            { id: 9, title: 'Cours Calcul Numérique et Algo', type: 'Cours', url: '/resources/L2/S3/calcul-numerique-algo/cours.pdf', description: 'Introduction au calcul numérique et algorithmique.' },
-            { id: 10, title: 'TD Calcul Numérique et Algo', type: 'TD', url: '/resources/L2/S3/calcul-numerique-algo/td.pdf', description: 'Travaux dirigés de calcul numérique.' }
-          ]
-        },
-        {
-          id: 's3-electricite',
-          name: 'Électricité',
-          resources: [
-            { id: 11, title: 'Cours Électricité', type: 'Cours', url: '/resources/L2/S3/electricite/cours.pdf', description: 'Cours d\'électricité du semestre 3.' },
-            { id: 12, title: 'TD Électricité', type: 'TD', url: '/resources/L2/S3/electricite/td.pdf', description: 'Travaux dirigés d\'électricité.' }
-          ]
-        },
-        {
-          id: 's3-mecanique-generale',
-          name: 'Mécanique Générale',
-          resources: [
-            { id: 13, title: 'Cours Mécanique Générale', type: 'Cours', url: '/resources/L2/S3/mecanique-generale/cours.pdf', description: 'Mécanique générale du semestre 3.' },
-            { id: 14, title: 'TD Mécanique Générale', type: 'TD', url: '/resources/L2/S3/mecanique-generale/td.pdf', description: 'Travaux dirigés de mécanique générale.' }
-          ]
-        },
-        {
-          id: 's3-optique',
-          name: 'Optique',
-          resources: [
-            { id: 15, title: 'Cours Optique', type: 'Cours', url: '/resources/L2/S3/optique/cours.pdf', description: 'Cours d\'optique du semestre 3.' },
-            { id: 16, title: 'TD Optique', type: 'TD', url: '/resources/L2/S3/optique/td.pdf', description: 'Travaux dirigés d\'optique.' }
-          ]
-        }
-      ]
-    },
-    {
-      id: 'S4',
-      name: 'Semestre 4',
-      subjects: [
-        {
-          id: 's4-systeme-eq-diff',
-          name: 'Système d\'Équations Différentielles',
-          resources: [
-            { id: 17, title: 'Cours Système d\'Éq. Diff.', type: 'Cours', url: '/resources/L2/S4/systeme-eq-diff/cours.pdf', description: 'Systèmes d\'équations différentielles.' },
-            { id: 18, title: 'TD Système d\'Éq. Diff.', type: 'TD', url: '/resources/L2/S4/systeme-eq-diff/td.pdf', description: 'Travaux dirigés.' }
-          ]
-        },
-        {
-          id: 's4-espace-euclidien-hermitien',
-          name: 'Espace Euclidien et Hermitien',
-          resources: [
-            { id: 19, title: 'Cours Espace Euclidien et Hermitien', type: 'Cours', url: '/resources/L2/S4/espace-euclidien-hermitien/cours.pdf', description: 'Espaces euclidiens et hermitiens.' },
-            { id: 20, title: 'TD Espace Euclidien et Hermitien', type: 'TD', url: '/resources/L2/S4/espace-euclidien-hermitien/td.pdf', description: 'Travaux dirigés.' }
-          ]
-        },
-        {
-          id: 's4-series-integrales',
-          name: 'Séries et Intégrales',
-          resources: [
-            { id: 21, title: 'Cours Séries et Intégrales', type: 'Cours', url: '/resources/L2/S4/series-integrales/cours.pdf', description: 'Séries numériques et intégrales.' },
-            { id: 22, title: 'TD Séries et Intégrales', type: 'TD', url: '/resources/L2/S4/series-integrales/td.pdf', description: 'Travaux dirigés.' }
-          ]
-        },
-        {
-          id: 's4-geometrie-surfaces',
-          name: 'Géométrie des Surfaces',
-          resources: [
-            { id: 23, title: 'Cours Géométrie des Surfaces', type: 'Cours', url: '/resources/L2/S4/geometrie-surfaces/cours.pdf', description: 'Géométrie différentielle des surfaces.' },
-            { id: 24, title: 'TD Géométrie des Surfaces', type: 'TD', url: '/resources/L2/S4/geometrie-surfaces/td.pdf', description: 'Travaux dirigés.' }
-          ]
-        },
-        {
-          id: 's4-loi-proba-tests',
-          name: 'Loi des Probabilités et Tests',
-          resources: [
-            { id: 25, title: 'Cours Loi des Probabilités et Tests', type: 'Cours', url: '/resources/L2/S4/loi-proba-tests/cours.pdf', description: 'Lois de probabilités et tests statistiques.' },
-            { id: 26, title: 'TD Loi des Probabilités et Tests', type: 'TD', url: '/resources/L2/S4/loi-proba-tests/td.pdf', description: 'Travaux dirigés.' }
-          ]
-        },
-        {
-          id: 's4-calcul-numerique-algo',
-          name: 'Calcul Numérique et Algorithmique',
-          resources: [
-            { id: 27, title: 'Cours Calcul Numérique et Algorithmique', type: 'Cours', url: '/resources/L2/S4/calcul-numerique-algo/cours.pdf', description: 'Approfondissement du calcul numérique et algorithmique.' },
-            { id: 28, title: 'TD Calcul Numérique et Algorithmique', type: 'TD', url: '/resources/L2/S4/calcul-numerique-algo/td.pdf', description: 'Travaux dirigés.' }
-          ]
-        },
-        {
-          id: 's4-thermodynamique',
-          name: 'Thermodynamique Physique Statistique',
-          resources: [
-            { id: 29, title: 'Cours Thermodynamique Physique Statistique', type: 'Cours', url: '/resources/L2/S4/thermodynamique/cours.pdf', description: 'Thermodynamique et physique statistique.' },
-            { id: 30, title: 'TD Thermodynamique Physique Statistique', type: 'TD', url: '/resources/L2/S4/thermodynamique/td.pdf', description: 'Travaux dirigés.' }
-          ]
-        },
-        {
-          id: 's4-mecanique-generale',
-          name: 'Mécanique Générale',
-          resources: [
-            { id: 31, title: 'Cours Mécanique Générale', type: 'Cours', url: '/resources/L2/S4/mecanique-generale/cours.pdf', description: 'Mécanique générale du semestre 4.' },
-            { id: 32, title: 'TD Mécanique Générale', type: 'TD', url: '/resources/L2/S4/mecanique-generale/td.pdf', description: 'Travaux dirigés.' }
-          ]
-        }
-      ]
+const data    = ref(null)
+const loading = ref(true)
+const error   = ref(null)
+
+onMounted(async () => {
+  try {
+    const res = await fetch('/resources-L2.json')
+    if (!res.ok) throw new Error(`HTTP ${res.status}`)
+    data.value = await res.json()
+    if (data.value?.semesters?.length) {
+      activeSemester.value = data.value.semesters[0].id
     }
-  ]
-}
+  } catch (e) {
+    error.value = 'Impossible de charger les ressources.'
+    console.error(e)
+  } finally {
+    loading.value = false
+  }
+})
 
 const activeSemester = ref('S3')
-const openSubject = ref(null)
+const openSubject    = ref(null)
 
 const currentSemester = computed(() =>
-  data.semesters.find(s => s.id === activeSemester.value)
+  data.value?.semesters?.find(s => s.id === activeSemester.value)
 )
 
 const toggleSubject = (id) => {
@@ -160,9 +34,9 @@ const toggleSubject = (id) => {
 }
 
 const typeColor = (type) => {
-  return type === 'Cours'
-    ? 'bg-blue-100 dark:bg-blue-900 text-blue-700 dark:text-blue-300'
-    : 'bg-green-100 dark:bg-green-900 text-green-700 dark:text-green-300'
+  if (type === 'Cours')  return 'bg-blue-100 dark:bg-blue-900 text-blue-700 dark:text-blue-300'
+  if (type === 'Examen') return 'bg-orange-100 dark:bg-orange-900 text-orange-700 dark:text-orange-300'
+  return 'bg-green-100 dark:bg-green-900 text-green-700 dark:text-green-300'
 }
 </script>
 
@@ -195,6 +69,23 @@ const typeColor = (type) => {
     <!-- Content -->
     <section class="section -mt-8">
       <div class="container-custom max-w-4xl mx-auto">
+
+        <!-- Loading -->
+        <div v-if="loading" class="flex items-center justify-center py-20 gap-3 text-muted-foreground">
+          <svg class="w-5 h-5 animate-spin" fill="none" viewBox="0 0 24 24">
+            <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"/>
+            <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8v8H4z"/>
+          </svg>
+          <span class="text-sm">Chargement des ressources…</span>
+        </div>
+
+        <!-- Error -->
+        <div v-else-if="error" class="flex items-start gap-3 bg-red-50 dark:bg-red-950 border border-red-300 dark:border-red-700 rounded-xl p-4 mb-10">
+          <span class="text-xl flex-shrink-0">❌</span>
+          <p class="text-sm text-red-800 dark:text-red-200">{{ error }}</p>
+        </div>
+
+        <template v-else-if="data">
 
         <!-- Warning -->
         <div class="flex items-start gap-3 bg-amber-50 dark:bg-amber-950 border border-amber-300 dark:border-amber-700 rounded-xl p-4 mb-10">
@@ -293,6 +184,8 @@ const typeColor = (type) => {
             </RouterLink>
           </div>
         </div>
+
+        </template> <!-- end v-else-if="data" -->
 
       </div>
     </section>

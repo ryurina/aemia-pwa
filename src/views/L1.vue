@@ -1,143 +1,33 @@
 <script setup>
-import { ref, computed } from 'vue'
+import { ref, computed, onMounted } from 'vue'
 import { RouterLink } from 'vue-router'
 
-// Import the JSON data — place resources-L1.json in your public folder
-// and fetch it, or import directly if using Vite static imports.
-// Here we define the data inline matching resources-L1.json structure.
-const data = {
-  level: 'L1',
-  semesters: [
-    {
-      id: 'S1',
-      name: 'Semestre 1',
-      subjects: [
-        {
-          id: 's1-algebre-lineaire',
-          name: 'Algèbre Linéaire',
-          resources: [
-            { id: 1, title: 'Cours Algèbre Linéaire', type: 'Cours', url: '/resources/L1/S1/algebre-lineaire/cours.pdf', description: 'Cours complet d\'algèbre linéaire S1.' },
-            { id: 2, title: 'TD Algèbre Linéaire', type: 'TD', url: '/resources/L1/S1/algebre-lineaire/td.pdf', description: 'Travaux dirigés d\'algèbre linéaire.' }
-          ]
-        },
-        {
-          id: 's1-analyse-base',
-          name: 'Analyse de Base',
-          resources: [
-            { id: 3, title: 'Cours Analyse de Base', type: 'Cours', url: '/resources/L1/S1/analyse-base/cours.pdf', description: 'Introduction à l\'analyse mathématique.' },
-            { id: 4, title: 'TD Analyse de Base', type: 'TD', url: '/resources/L1/S1/analyse-base/td.pdf', description: 'Exercices et travaux dirigés d\'analyse.' }
-          ]
-        },
-        {
-          id: 's1-geometrie',
-          name: 'Géométrie',
-          resources: [
-            { id: 5, title: 'Cours Géométrie', type: 'Cours', url: '/resources/L1/S1/geometrie/cours.pdf', description: 'Géométrie du semestre 1.' },
-            { id: 6, title: 'TD Géométrie', type: 'TD', url: '/resources/L1/S1/geometrie/td.pdf', description: 'Travaux dirigés de géométrie.' }
-          ]
-        },
-        {
-          id: 's1-proba-stat',
-          name: 'Probabilité et Statistique',
-          resources: [
-            { id: 7, title: 'Cours Probabilité et Statistique', type: 'Cours', url: '/resources/L1/S1/proba-stat/cours.pdf', description: 'Introduction aux probabilités et statistiques.' },
-            { id: 8, title: 'TD Probabilité et Statistique', type: 'TD', url: '/resources/L1/S1/proba-stat/td.pdf', description: 'Exercices de probabilités et statistiques.' }
-          ]
-        },
-        {
-          id: 's1-physique',
-          name: 'Physique',
-          resources: [
-            { id: 9, title: 'Cours Physique', type: 'Cours', url: '/resources/L1/S1/physique/cours.pdf', description: 'Cours de physique du semestre 1.' },
-            { id: 10, title: 'TD Physique', type: 'TD', url: '/resources/L1/S1/physique/td.pdf', description: 'Travaux dirigés de physique.' }
-          ]
-        },
-        {
-          id: 's1-francais',
-          name: 'Français',
-          resources: [
-            { id: 11, title: 'Cours Français', type: 'Cours', url: '/resources/L1/S1/francais/cours.pdf', description: 'Cours de français du semestre 1.' }
-          ]
-        },
-        {
-          id: 's1-ntic',
-          name: 'NTIC',
-          resources: [
-            { id: 12, title: 'Cours NTIC', type: 'Cours', url: '/resources/L1/S1/ntic/cours.pdf', description: 'Nouvelles technologies de l\'information et de la communication.' }
-          ]
-        }
-      ]
-    },
-    {
-      id: 'S2',
-      name: 'Semestre 2',
-      subjects: [
-        {
-          id: 's2-geo-eq-diff',
-          name: 'Géométrie et Équations Différentielles',
-          resources: [
-            { id: 13, title: 'Cours Géométrie et Éq. Diff.', type: 'Cours', url: '/resources/L1/S2/geo-eq-diff/cours.pdf', description: 'Géométrie et introduction aux équations différentielles.' },
-            { id: 14, title: 'TD Géométrie et Éq. Diff.', type: 'TD', url: '/resources/L1/S2/geo-eq-diff/td.pdf', description: 'Travaux dirigés.' }
-          ]
-        },
-        {
-          id: 's2-physique',
-          name: 'Physique',
-          resources: [
-            { id: 15, title: 'Cours Physique', type: 'Cours', url: '/resources/L1/S2/physique/cours.pdf', description: 'Cours de physique du semestre 2.' },
-            { id: 16, title: 'TD Physique', type: 'TD', url: '/resources/L1/S2/physique/td.pdf', description: 'Travaux dirigés de physique.' }
-          ]
-        },
-        {
-          id: 's2-fonctions-numeriques',
-          name: 'Fonctions Numériques',
-          resources: [
-            { id: 17, title: 'Cours Fonctions Numériques', type: 'Cours', url: '/resources/L1/S2/fonctions-numeriques/cours.pdf', description: 'Étude des fonctions numériques.' },
-            { id: 18, title: 'TD Fonctions Numériques', type: 'TD', url: '/resources/L1/S2/fonctions-numeriques/td.pdf', description: 'Exercices sur les fonctions numériques.' }
-          ]
-        },
-        {
-          id: 's2-proba-stat',
-          name: 'Probabilité et Statistique',
-          resources: [
-            { id: 19, title: 'Cours Probabilité et Statistique', type: 'Cours', url: '/resources/L1/S2/proba-stat/cours.pdf', description: 'Approfondissement des probabilités et statistiques.' },
-            { id: 20, title: 'TD Probabilité et Statistique', type: 'TD', url: '/resources/L1/S2/proba-stat/td.pdf', description: 'Exercices de probabilités et statistiques.' }
-          ]
-        },
-        {
-          id: 's2-informatique',
-          name: 'Informatique',
-          resources: [
-            { id: 21, title: 'Cours Informatique', type: 'Cours', url: '/resources/L1/S2/informatique/cours.pdf', description: 'Introduction à l\'informatique.' },
-            { id: 22, title: 'TD Informatique', type: 'TD', url: '/resources/L1/S2/informatique/td.pdf', description: 'Travaux dirigés d\'informatique.' }
-          ]
-        },
-        {
-          id: 's2-mecanique-generale',
-          name: 'Mécanique Générale',
-          resources: [
-            { id: 23, title: 'Cours Mécanique Générale', type: 'Cours', url: '/resources/L1/S2/mecanique-generale/cours.pdf', description: 'Cours de mécanique générale.' },
-            { id: 24, title: 'TD Mécanique Générale', type: 'TD', url: '/resources/L1/S2/mecanique-generale/td.pdf', description: 'Travaux dirigés de mécanique générale.' }
-          ]
-        },
-        {
-          id: 's2-algebre',
-          name: 'Algèbre',
-          resources: [
-            { id: 25, title: 'Cours Algèbre', type: 'Cours', url: '/resources/L1/S2/algebre/cours.pdf', description: 'Cours d\'algèbre du semestre 2.' },
-            { id: 26, title: 'TD Algèbre', type: 'TD', url: '/resources/L1/S2/algebre/td.pdf', description: 'Travaux dirigés d\'algèbre.' }
-          ]
-        }
-      ]
+const data    = ref(null)
+const loading = ref(true)
+const error   = ref(null)
+
+onMounted(async () => {
+  try {
+    const res = await fetch('/resources-L1.json')
+    if (!res.ok) throw new Error(`HTTP ${res.status}`)
+    data.value = await res.json()
+    // Set first semester as default once data is loaded
+    if (data.value?.semesters?.length) {
+      activeSemester.value = data.value.semesters[0].id
     }
-  ]
-}
+  } catch (e) {
+    error.value = 'Impossible de charger les ressources.'
+    console.error(e)
+  } finally {
+    loading.value = false
+  }
+})
 
 const activeSemester = ref('S1')
-const openSubject = ref(null)
+const openSubject    = ref(null)
 
 const currentSemester = computed(() =>
-  data.semesters.find(s => s.id === activeSemester.value)
+  data.value?.semesters?.find(s => s.id === activeSemester.value)
 )
 
 const toggleSubject = (id) => {
@@ -180,6 +70,23 @@ const typeColor = (type) => {
     <!-- Content -->
     <section class="section -mt-8">
       <div class="container-custom max-w-4xl mx-auto">
+
+        <!-- Loading -->
+        <div v-if="loading" class="flex items-center justify-center py-20 gap-3 text-muted-foreground">
+          <svg class="w-5 h-5 animate-spin" fill="none" viewBox="0 0 24 24">
+            <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"/>
+            <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8v8H4z"/>
+          </svg>
+          <span class="text-sm">Chargement des ressources…</span>
+        </div>
+
+        <!-- Error -->
+        <div v-else-if="error" class="flex items-start gap-3 bg-red-50 dark:bg-red-950 border border-red-300 dark:border-red-700 rounded-xl p-4 mb-10">
+          <span class="text-xl flex-shrink-0">❌</span>
+          <p class="text-sm text-red-800 dark:text-red-200">{{ error }}</p>
+        </div>
+
+        <template v-else-if="data">
 
         <!-- Warning -->
         <div class="flex items-start gap-3 bg-amber-50 dark:bg-amber-950 border border-amber-300 dark:border-amber-700 rounded-xl p-4 mb-10">
@@ -278,6 +185,8 @@ const typeColor = (type) => {
             </RouterLink>
           </div>
         </div>
+
+        </template> <!-- end v-else-if="data" -->
 
       </div>
     </section>

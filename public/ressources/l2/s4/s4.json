@@ -1,0 +1,161 @@
+{
+    "algebre": [
+        {
+            "id": 1,
+            "name": "euclidien_hermitien_2021_22.pdf",
+            "path": "/static/ressources/l2/s4/Algebre/euclidien_hermitien_2021_22.pdf"
+        },
+        {
+            "id": 2,
+            "name": "formequadrev_2021_22.pdf",
+            "path": "/static/ressources/l2/s4/Algebre/formequadrev_2021_22.pdf"
+        },
+        {
+            "id": 3,
+            "name": "td_S4_ex_2021_22.pdf",
+            "path": "/static/ressources/l2/s4/Algebre/td/td_S4_ex_2021_22.pdf"
+        },
+        {
+            "id": 4,
+            "name": "exam_algebre.pdf",
+            "path": "/static/ressources/l2/s4/Algebre/exam_algebre.pdf"
+        }
+    ],
+    "analyse": [
+        {
+            "id": 1,
+            "name": "Analyse_2_semestre_4.pdf",
+            "path": "/static/ressources/l2/s4/Analyse/Analyse_2_semestre_4.pdf"
+        },
+        {
+            "id": 2,
+            "name": "exam_serie_integrale.pdf",
+            "path": "/static/ressources/l2/s4/Analyse/exam_serie_integrale.pdf"
+        }
+    ],
+    "geom": [
+        {
+            "id": 1,
+            "name": "notes-formes-differentielles.pdf",
+            "path": "/static/ressources/l2/s4/geom/notes-formes-differentielles.pdf"
+        },
+        {
+            "id": 2,
+            "name": "TD_GEOMETRIE_S4.pdf",
+            "path": "/static/ressources/l2/s4/geom/td/TD_GEOMETRIE_S4.pdf"
+        },
+        {
+            "id": 3,
+            "name": "exam_geometrie.pdf",
+            "path": "/static/ressources/l2/s4/geom/exam_geometrie.pdf"
+        }
+    ],
+    "proba": [
+        {
+            "id": 1,
+            "name": "aide_memoire_proba_stats.pdf",
+            "path": "/static/ressources/l2/s4/proba/aide_memoire_proba_stats.pdf"
+        },
+        {
+            "id": 2,
+            "name": "td_estimation_no_2.pdf",
+            "path": "/static/ressources/l2/s4/proba/td_estimation_no_2.pdf"
+        },
+        {
+            "id": 3,
+            "name": "Td_Probabilite_S4_Serie_No1.pdf",
+            "path": "/static/ressources/l2/s4/proba/Td_Probabilite_S4_Serie_No1.pdf"
+        }
+    ],
+    "cal_num": [
+        {
+            "id": 1,
+            "name": "methode_numerique.pdf",
+            "path": "/static/ressources/l2/s4/Calc_num/methode_numerique.pdf"
+        },
+        {
+            "id": 2,
+            "name": "ch_zeros.pdf",
+            "path": "/static/ressources/l2/s4/Calc_num/ch_zeros.pdf"
+        },
+        {
+            "id": 3,
+            "name": "exam_calc_num.pdf",
+            "path": "/static/ressources/l2/s4/Calc_num/exam_calc_num.pdf"
+        }
+    ],
+    "meca": [
+        {
+            "id": 1,
+            "name": "A_RETENIR_Meca_solide_Dynamique.pdf",
+            "path": "/static/ressources/l2/s4/MECA2022/A_RETENIR_Meca_solide_Dynamique.pdf"
+        },
+        {
+            "id": 2,
+            "name": "Chapitre_6_Dynamique.pdf",
+            "path": "/static/ressources/l2/s4/MECA2022/Chapitre_6_Dynamique.pdf"
+        },
+        {
+            "id": 3,
+            "name": "td_Corrige_Probleme_3_TD_MECA_GENE_S4_Maths_Dynamique_2022.pdf",
+            "path": "/static/ressources/l2/s4/MECA2022/td/td_Corrige_Probleme_3_TD_MECA_GENE_S4_Maths_Dynamique_2022.pdf"
+        },
+        {
+            "id": 4,
+            "name": "td_Corrige_Probleme_dynamique_du_solide_2020.pdf",
+            "path": "/static/ressources/l2/s4/MECA2022/td/td_Corrige_Probleme_dynamique_du_solide_2020.pdf"
+        },
+        {
+            "id": 5,
+            "name": "td_Probleme_Dynamique_du_solide_2020.pdf",
+            "path": "/static/ressources/l2/s4/MECA2022/td/td_Probleme_Dynamique_du_solide_2020.pdf"
+        },
+        {
+            "id": 6,
+            "name": "td_TD_MECA_GENE_S4_Maths_Cinetique_Dynamique_2022.pdf",
+            "path": "/static/ressources/l2/s4/MECA2022/td/td_TD_MECA_GENE_S4_Maths_Cinetique_Dynamique_2022.pdf"
+        },
+        {
+            "id": 7,
+            "name": "td_Examen_RATTRAPAGE_MECA_GENE_S4_Maths_2017.pdf",
+            "path": "/static/ressources/l2/s4/MECA2022/td/td_Examen_RATTRAPAGE_MECA_GENE_S4_Maths_2017.pdf"
+        },
+        {
+            "id": 8,
+            "name": "exam_meca.pdf",
+            "path": "/static/ressources/l2/s4/MECA2022/exam_meca.pdf"
+        },
+        {
+            "id": 9,
+            "name": "exam_meca_rattrapage.pdf",
+            "path": "/static/ressources/l2/s4/MECA2022/exam_meca_rattrapage.pdf"
+        }
+    ],
+    "thermo": [
+        {
+            "id": 1,
+            "name": "Cours_thermo_phys_stat_2021_2022.pdf",
+            "path": "/static/ressources/l2/s4/thermo/Cours_thermo_phys_stat_2021_2022.pdf"
+        },
+        {
+            "id": 2,
+            "name": "Thermodynamique_Physique_Statistique_Maths_S4.pdf",
+            "path": "/static/ressources/l2/s4/thermo/Thermodynamique_Physique_Statistique_Maths_S4.pdf"
+        },
+        {
+            "id": 3,
+            "name": "TD_Thermodynamique_Physique_S4_Maths_Partie_I.pdf",
+            "path": "/static/ressources/l2/s4/thermo/TD_Thermodynamique_Physique_S4_Maths_Partie_I.pdf"
+        },
+        {
+            "id": 4,
+            "name": "exam_thermo.pdf",
+            "path": "/static/ressources/l2/s4/thermo/exam_thermo.pdf"
+        },
+        {
+            "id": 5,
+            "name": "exam_thermo_rattrapage.pdf",
+            "path": "/static/ressources/l2/s4/thermo/exam_thermo_rattrapage.pdf"
+        }
+    ]
+}

@@ -1,376 +1,23 @@
 <script setup>
-import { ref, computed } from 'vue'
+import { ref, computed, onMounted } from 'vue'
 import { RouterLink } from 'vue-router'
 
-const specialties = [
-  {
-    id: 'mf',
-    name: 'Mathématiques Fondamentales',
-    shortName: 'Math. Fond.',
-    icon: '∑',
-    color: 'blue',
-    semesters: [
-      {
-        id: 'S5',
-        name: 'Semestre 5',
-        subjects: [
-          {
-            id: 'mf-s5-analyse-num',
-            name: 'Analyse Numérique et Algorithmique',
-            resources: [
-              { id: 1, title: 'Cours Analyse Numérique et Algorithmique', type: 'Cours', url: '/resources/L3/MF/S5/analyse-numerique-algo/cours.pdf', description: 'Analyse numérique et algorithmique.' },
-              { id: 2, title: 'TD Analyse Numérique et Algorithmique', type: 'TD', url: '/resources/L3/MF/S5/analyse-numerique-algo/td.pdf', description: 'Travaux dirigés.' }
-            ]
-          },
-          {
-            id: 'mf-s5-algebre-appliquee',
-            name: 'Algèbre Appliquée',
-            resources: [
-              { id: 3, title: 'Cours Algèbre Appliquée', type: 'Cours', url: '/resources/L3/MF/S5/algebre-appliquee/cours.pdf', description: 'Algèbre appliquée.' },
-              { id: 4, title: 'TD Algèbre Appliquée', type: 'TD', url: '/resources/L3/MF/S5/algebre-appliquee/td.pdf', description: 'Travaux dirigés.' }
-            ]
-          },
-          {
-            id: 'mf-s5-espace-metrique',
-            name: 'Espace Métrique et Espace Vectoriel Normé',
-            resources: [
-              { id: 5, title: 'Cours Espace Métrique et EVN', type: 'Cours', url: '/resources/L3/MF/S5/espace-metrique-evn/cours.pdf', description: 'Espaces métriques et espaces vectoriels normés.' },
-              { id: 6, title: 'TD Espace Métrique et EVN', type: 'TD', url: '/resources/L3/MF/S5/espace-metrique-evn/td.pdf', description: 'Travaux dirigés.' }
-            ]
-          },
-          {
-            id: 'mf-s5-geo-affine-proj',
-            name: 'Géométrie Affine et Projective',
-            resources: [
-              { id: 7, title: 'Cours Géométrie Affine et Projective', type: 'Cours', url: '/resources/L3/MF/S5/geo-affine-projective/cours.pdf', description: 'Géométries affines et projectives.' },
-              { id: 8, title: 'TD Géométrie Affine et Projective', type: 'TD', url: '/resources/L3/MF/S5/geo-affine-projective/td.pdf', description: 'Travaux dirigés.' }
-            ]
-          },
-          {
-            id: 'mf-s5-differentiabilite',
-            name: 'Différentiabilité dans un Banach — Application',
-            resources: [
-              { id: 9, title: 'Cours Différentiabilité dans un Banach', type: 'Cours', url: '/resources/L3/MF/S5/differentiabilite-banach/cours.pdf', description: 'Différentiabilité dans un espace de Banach.' },
-              { id: 10, title: 'TD Différentiabilité dans un Banach', type: 'TD', url: '/resources/L3/MF/S5/differentiabilite-banach/td.pdf', description: 'Travaux dirigés.' }
-            ]
-          },
-          {
-            id: 'mf-s5-mesure-integration',
-            name: 'Mesure et Intégration',
-            resources: [
-              { id: 11, title: 'Cours Mesure et Intégration', type: 'Cours', url: '/resources/L3/MF/S5/mesure-integration/cours.pdf', description: 'Théorie de la mesure et intégration.' },
-              { id: 12, title: 'TD Mesure et Intégration', type: 'TD', url: '/resources/L3/MF/S5/mesure-integration/td.pdf', description: 'Travaux dirigés.' }
-            ]
-          }
-        ]
-      },
-      {
-        id: 'S6',
-        name: 'Semestre 6',
-        subjects: [
-          {
-            id: 'mf-s6-topologie',
-            name: 'Topologie Générale et Espace Fonctionnel',
-            resources: [
-              { id: 13, title: 'Cours Topologie Générale', type: 'Cours', url: '/resources/L3/MF/S6/topologie-generale/cours.pdf', description: 'Topologie générale et espaces fonctionnels.' },
-              { id: 14, title: 'TD Topologie Générale', type: 'TD', url: '/resources/L3/MF/S6/topologie-generale/td.pdf', description: 'Travaux dirigés.' }
-            ]
-          },
-          {
-            id: 'mf-s6-integration-lp',
-            name: 'Intégration (Espace Lᵖ et Représentation)',
-            resources: [
-              { id: 15, title: 'Cours Intégration Espace Lᵖ', type: 'Cours', url: '/resources/L3/MF/S6/integration-lp/cours.pdf', description: 'Intégration dans les espaces Lᵖ et représentation.' },
-              { id: 16, title: 'TD Intégration Espace Lᵖ', type: 'TD', url: '/resources/L3/MF/S6/integration-lp/td.pdf', description: 'Travaux dirigés.' }
-            ]
-          },
-          {
-            id: 'mf-s6-eq-diff',
-            name: 'Équations Différentielles',
-            resources: [
-              { id: 17, title: 'Cours Équations Différentielles', type: 'Cours', url: '/resources/L3/MF/S6/eq-differentielles/cours.pdf', description: 'Équations différentielles.' },
-              { id: 18, title: 'TD Équations Différentielles', type: 'TD', url: '/resources/L3/MF/S6/eq-differentielles/td.pdf', description: 'Travaux dirigés.' }
-            ]
-          },
-          {
-            id: 'mf-s6-methode-iterative',
-            name: 'Méthode Itérative et Introduction aux Éléments Finis',
-            resources: [
-              { id: 19, title: 'Cours Méthodes Itératives et Éléments Finis', type: 'Cours', url: '/resources/L3/MF/S6/methode-iterative-elements-finis/cours.pdf', description: 'Méthodes itératives et introduction aux éléments finis.' },
-              { id: 20, title: 'TD Méthodes Itératives et Éléments Finis', type: 'TD', url: '/resources/L3/MF/S6/methode-iterative-elements-finis/td.pdf', description: 'Travaux dirigés.' }
-            ]
-          },
-          {
-            id: 'mf-s6-modules-algebres',
-            name: 'Modules et Algèbres Graduées',
-            resources: [
-              { id: 21, title: 'Cours Modules et Algèbres Graduées', type: 'Cours', url: '/resources/L3/MF/S6/modules-algebres-graduees/cours.pdf', description: 'Modules et algèbres graduées.' },
-              { id: 22, title: 'TD Modules et Algèbres Graduées', type: 'TD', url: '/resources/L3/MF/S6/modules-algebres-graduees/td.pdf', description: 'Travaux dirigés.' }
-            ]
-          },
-          {
-            id: 'mf-s6-geo-affine-proj',
-            name: 'Géométries Affines et Projectives',
-            resources: [
-              { id: 23, title: 'Cours Géométries Affines et Projectives', type: 'Cours', url: '/resources/L3/MF/S6/geo-affine-projective/cours.pdf', description: 'Géométries affines et projectives.' },
-              { id: 24, title: 'TD Géométries Affines et Projectives', type: 'TD', url: '/resources/L3/MF/S6/geo-affine-projective/td.pdf', description: 'Travaux dirigés.' }
-            ]
-          }
-        ]
-      }
-    ]
-  },
-  {
-    id: 'ma',
-    name: 'Mathématiques Appliquées',
-    shortName: 'Math. App.',
-    icon: '∫',
-    color: 'green',
-    semesters: [
-      {
-        id: 'S5',
-        name: 'Semestre 5',
-        subjects: [
-          {
-            id: 'ma-s5-probabilite',
-            name: 'Probabilité',
-            resources: [
-              { id: 1, title: 'Cours Probabilité', type: 'Cours', url: '/resources/L3/MA/S5/probabilite/cours.pdf', description: 'Théorie des probabilités.' },
-              { id: 2, title: 'TD Probabilité', type: 'TD', url: '/resources/L3/MA/S5/probabilite/td.pdf', description: 'Travaux dirigés.' }
-            ]
-          },
-          {
-            id: 'ma-s5-optimisation',
-            name: 'Optimisation et Analyse Numérique',
-            resources: [
-              { id: 3, title: 'Cours Optimisation et Analyse Numérique', type: 'Cours', url: '/resources/L3/MA/S5/optimisation-analyse-num/cours.pdf', description: 'Optimisation et analyse numérique.' },
-              { id: 4, title: 'TD Optimisation et Analyse Numérique', type: 'TD', url: '/resources/L3/MA/S5/optimisation-analyse-num/td.pdf', description: 'Travaux dirigés.' }
-            ]
-          },
-          {
-            id: 'ma-s5-mecanique-lagrange',
-            name: 'Mécanique de Lagrange',
-            resources: [
-              { id: 5, title: 'Cours Mécanique de Lagrange', type: 'Cours', url: '/resources/L3/MA/S5/mecanique-lagrange/cours.pdf', description: 'Mécanique lagrangienne.' },
-              { id: 6, title: 'TD Mécanique de Lagrange', type: 'TD', url: '/resources/L3/MA/S5/mecanique-lagrange/td.pdf', description: 'Travaux dirigés.' }
-            ]
-          },
-          {
-            id: 'ma-s5-algebre-appliquee',
-            name: 'Algèbre Appliquée',
-            resources: [
-              { id: 7, title: 'Cours Algèbre Appliquée', type: 'Cours', url: '/resources/L3/MA/S5/algebre-appliquee/cours.pdf', description: 'Algèbre appliquée.' },
-              { id: 8, title: 'TD Algèbre Appliquée', type: 'TD', url: '/resources/L3/MA/S5/algebre-appliquee/td.pdf', description: 'Travaux dirigés.' }
-            ]
-          },
-          {
-            id: 'ma-s5-espace-metrique',
-            name: 'Espace Métrique et Espace Vectoriel Normé',
-            resources: [
-              { id: 9, title: 'Cours Espace Métrique et EVN', type: 'Cours', url: '/resources/L3/MA/S5/espace-metrique-evn/cours.pdf', description: 'Espaces métriques et espaces vectoriels normés.' },
-              { id: 10, title: 'TD Espace Métrique et EVN', type: 'TD', url: '/resources/L3/MA/S5/espace-metrique-evn/td.pdf', description: 'Travaux dirigés.' }
-            ]
-          },
-          {
-            id: 'ma-s5-geo-affine-proj',
-            name: 'Géométrie Affine et Projective',
-            resources: [
-              { id: 11, title: 'Cours Géométrie Affine et Projective', type: 'Cours', url: '/resources/L3/MA/S5/geo-affine-projective/cours.pdf', description: 'Géométries affines et projectives.' },
-              { id: 12, title: 'TD Géométrie Affine et Projective', type: 'TD', url: '/resources/L3/MA/S5/geo-affine-projective/td.pdf', description: 'Travaux dirigés.' }
-            ]
-          },
-          {
-            id: 'ma-s5-differentiabilite',
-            name: 'Différentiabilité dans un Banach — Application',
-            resources: [
-              { id: 13, title: 'Cours Différentiabilité dans un Banach', type: 'Cours', url: '/resources/L3/MA/S5/differentiabilite-banach/cours.pdf', description: 'Différentiabilité dans un espace de Banach.' },
-              { id: 14, title: 'TD Différentiabilité dans un Banach', type: 'TD', url: '/resources/L3/MA/S5/differentiabilite-banach/td.pdf', description: 'Travaux dirigés.' }
-            ]
-          },
-          {
-            id: 'ma-s5-mesure-integration',
-            name: 'Mesure et Intégration',
-            resources: [
-              { id: 15, title: 'Cours Mesure et Intégration', type: 'Cours', url: '/resources/L3/MA/S5/mesure-integration/cours.pdf', description: 'Théorie de la mesure et intégration.' },
-              { id: 16, title: 'TD Mesure et Intégration', type: 'TD', url: '/resources/L3/MA/S5/mesure-integration/td.pdf', description: 'Travaux dirigés.' }
-            ]
-          }
-        ]
-      },
-      {
-        id: 'S6',
-        name: 'Semestre 6',
-        subjects: [
-          {
-            id: 'ma-s6-topologie',
-            name: 'Topologie Générale et Espace Fonctionnel',
-            resources: [
-              { id: 17, title: 'Cours Topologie Générale', type: 'Cours', url: '/resources/L3/MA/S6/topologie-generale/cours.pdf', description: 'Topologie générale et espaces fonctionnels.' },
-              { id: 18, title: 'TD Topologie Générale', type: 'TD', url: '/resources/L3/MA/S6/topologie-generale/td.pdf', description: 'Travaux dirigés.' }
-            ]
-          },
-          {
-            id: 'ma-s6-integration-lp',
-            name: 'Intégration (Espace Lᵖ et Représentation)',
-            resources: [
-              { id: 19, title: 'Cours Intégration Espace Lᵖ', type: 'Cours', url: '/resources/L3/MA/S6/integration-lp/cours.pdf', description: 'Intégration dans les espaces Lᵖ.' },
-              { id: 20, title: 'TD Intégration Espace Lᵖ', type: 'TD', url: '/resources/L3/MA/S6/integration-lp/td.pdf', description: 'Travaux dirigés.' }
-            ]
-          },
-          {
-            id: 'ma-s6-eq-diff',
-            name: 'Équations Différentielles',
-            resources: [
-              { id: 21, title: 'Cours Équations Différentielles', type: 'Cours', url: '/resources/L3/MA/S6/eq-differentielles/cours.pdf', description: 'Équations différentielles.' },
-              { id: 22, title: 'TD Équations Différentielles', type: 'TD', url: '/resources/L3/MA/S6/eq-differentielles/td.pdf', description: 'Travaux dirigés.' }
-            ]
-          },
-          {
-            id: 'ma-s6-statistique',
-            name: 'Statistique',
-            resources: [
-              { id: 23, title: 'Cours Statistique', type: 'Cours', url: '/resources/L3/MA/S6/statistique/cours.pdf', description: 'Statistique.' },
-              { id: 24, title: 'TD Statistique', type: 'TD', url: '/resources/L3/MA/S6/statistique/td.pdf', description: 'Travaux dirigés.' }
-            ]
-          },
-          {
-            id: 'ma-s6-combinatoire',
-            name: 'Combinatoire',
-            resources: [
-              { id: 25, title: 'Cours Combinatoire', type: 'Cours', url: '/resources/L3/MA/S6/combinatoire/cours.pdf', description: 'Combinatoire.' },
-              { id: 26, title: 'TD Combinatoire', type: 'TD', url: '/resources/L3/MA/S6/combinatoire/td.pdf', description: 'Travaux dirigés.' }
-            ]
-          },
-          {
-            id: 'ma-s6-mecanique-hamilton',
-            name: 'Mécanique de Hamilton et Applications',
-            resources: [
-              { id: 27, title: 'Cours Mécanique de Hamilton', type: 'Cours', url: '/resources/L3/MA/S6/mecanique-hamilton/cours.pdf', description: 'Mécanique hamiltonienne et applications.' },
-              { id: 28, title: 'TD Mécanique de Hamilton', type: 'TD', url: '/resources/L3/MA/S6/mecanique-hamilton/td.pdf', description: 'Travaux dirigés.' }
-            ]
-          },
-          {
-            id: 'ma-s6-modules-algebres',
-            name: 'Modules et Algèbres Graduées & Anneaux',
-            resources: [
-              { id: 29, title: 'Cours Modules, Algèbres Graduées & Anneaux', type: 'Cours', url: '/resources/L3/MA/S6/modules-algebres-anneaux/cours.pdf', description: 'Modules, algèbres graduées et anneaux.' },
-              { id: 30, title: 'TD Modules, Algèbres Graduées & Anneaux', type: 'TD', url: '/resources/L3/MA/S6/modules-algebres-anneaux/td.pdf', description: 'Travaux dirigés.' }
-            ]
-          },
-          {
-            id: 'ma-s6-geo-affine-proj',
-            name: 'Géométries Affines et Projectives',
-            resources: [
-              { id: 31, title: 'Cours Géométries Affines et Projectives', type: 'Cours', url: '/resources/L3/MA/S6/geo-affine-projective/cours.pdf', description: 'Géométries affines et projectives.' },
-              { id: 32, title: 'TD Géométries Affines et Projectives', type: 'TD', url: '/resources/L3/MA/S6/geo-affine-projective/td.pdf', description: 'Travaux dirigés.' }
-            ]
-          }
-        ]
-      }
-    ]
-  },
-  {
-    id: 'paac',
-    name: 'Probabilités, Algèbre Algorithmique, Calcul Numérique et Statistique',
-    shortName: 'PAAC',
-    icon: 'π',
-    color: 'purple',
-    semesters: [
-      {
-        id: 'S5',
-        name: 'Semestre 5',
-        subjects: [
-          {
-            id: 'paac-s5-analyse-reelle',
-            name: 'Analyse Réelle',
-            resources: [
-              { id: 1, title: 'Cours Analyse Réelle', type: 'Cours', url: '/resources/L3/PAAC/S5/analyse-reelle/cours.pdf', description: 'Analyse réelle.' },
-              { id: 2, title: 'TD Analyse Réelle', type: 'TD', url: '/resources/L3/PAAC/S5/analyse-reelle/td.pdf', description: 'Travaux dirigés.' }
-            ]
-          },
-          {
-            id: 'paac-s5-algebre-algo',
-            name: 'Algèbre Algorithmique',
-            resources: [
-              { id: 3, title: 'Cours Algèbre Algorithmique', type: 'Cours', url: '/resources/L3/PAAC/S5/algebre-algorithmique/cours.pdf', description: 'Algèbre algorithmique.' },
-              { id: 4, title: 'TD Algèbre Algorithmique', type: 'TD', url: '/resources/L3/PAAC/S5/algebre-algorithmique/td.pdf', description: 'Travaux dirigés.' }
-            ]
-          },
-          {
-            id: 'paac-s5-probabilite',
-            name: 'Probabilité',
-            resources: [
-              { id: 5, title: 'Cours Probabilité', type: 'Cours', url: '/resources/L3/PAAC/S5/probabilite/cours.pdf', description: 'Théorie des probabilités.' },
-              { id: 6, title: 'TD Probabilité', type: 'TD', url: '/resources/L3/PAAC/S5/probabilite/td.pdf', description: 'Travaux dirigés.' }
-            ]
-          },
-          {
-            id: 'paac-s5-integration',
-            name: 'Intégration',
-            resources: [
-              { id: 7, title: 'Cours Intégration', type: 'Cours', url: '/resources/L3/PAAC/S5/integration/cours.pdf', description: 'Théorie de l\'intégration.' },
-              { id: 8, title: 'TD Intégration', type: 'TD', url: '/resources/L3/PAAC/S5/integration/td.pdf', description: 'Travaux dirigés.' }
-            ]
-          },
-          {
-            id: 'paac-s5-methode-numerique',
-            name: 'Méthode Numérique',
-            resources: [
-              { id: 9, title: 'Cours Méthode Numérique', type: 'Cours', url: '/resources/L3/PAAC/S5/methode-numerique/cours.pdf', description: 'Méthodes numériques.' },
-              { id: 10, title: 'TD Méthode Numérique', type: 'TD', url: '/resources/L3/PAAC/S5/methode-numerique/td.pdf', description: 'Travaux dirigés.' }
-            ]
-          }
-        ]
-      },
-      {
-        id: 'S6',
-        name: 'Semestre 6',
-        subjects: [
-          {
-            id: 'paac-s6-analyse-complexe',
-            name: 'Analyse Complexe',
-            resources: [
-              { id: 11, title: 'Cours Analyse Complexe', type: 'Cours', url: '/resources/L3/PAAC/S6/analyse-complexe/cours.pdf', description: 'Analyse complexe.' },
-              { id: 12, title: 'TD Analyse Complexe', type: 'TD', url: '/resources/L3/PAAC/S6/analyse-complexe/td.pdf', description: 'Travaux dirigés.' }
-            ]
-          },
-          {
-            id: 'paac-s6-algebre-algo',
-            name: 'Algèbre Algorithmique',
-            resources: [
-              { id: 13, title: 'Cours Algèbre Algorithmique', type: 'Cours', url: '/resources/L3/PAAC/S6/algebre-algorithmique/cours.pdf', description: 'Algèbre algorithmique avancée.' },
-              { id: 14, title: 'TD Algèbre Algorithmique', type: 'TD', url: '/resources/L3/PAAC/S6/algebre-algorithmique/td.pdf', description: 'Travaux dirigés.' }
-            ]
-          },
-          {
-            id: 'paac-s6-calcul-differentiel',
-            name: 'Calcul Différentiel',
-            resources: [
-              { id: 15, title: 'Cours Calcul Différentiel', type: 'Cours', url: '/resources/L3/PAAC/S6/calcul-differentiel/cours.pdf', description: 'Calcul différentiel.' },
-              { id: 16, title: 'TD Calcul Différentiel', type: 'TD', url: '/resources/L3/PAAC/S6/calcul-differentiel/td.pdf', description: 'Travaux dirigés.' }
-            ]
-          },
-          {
-            id: 'paac-s6-statistique',
-            name: 'Statistique',
-            resources: [
-              { id: 17, title: 'Cours Statistique', type: 'Cours', url: '/resources/L3/PAAC/S6/statistique/cours.pdf', description: 'Statistique.' },
-              { id: 18, title: 'TD Statistique', type: 'TD', url: '/resources/L3/PAAC/S6/statistique/td.pdf', description: 'Travaux dirigés.' }
-            ]
-          },
-          {
-            id: 'paac-s6-methode-numerique',
-            name: 'Méthode Numérique',
-            resources: [
-              { id: 19, title: 'Cours Méthode Numérique', type: 'Cours', url: '/resources/L3/PAAC/S6/methode-numerique/cours.pdf', description: 'Méthodes numériques avancées.' },
-              { id: 20, title: 'TD Méthode Numérique', type: 'TD', url: '/resources/L3/PAAC/S6/methode-numerique/td.pdf', description: 'Travaux dirigés.' }
-            ]
-          }
-        ]
-      }
-    ]
+const data    = ref(null)
+const loading = ref(true)
+const error   = ref(null)
+
+onMounted(async () => {
+  try {
+    const res = await fetch('/resources-L3.json')
+    if (!res.ok) throw new Error(`HTTP ${res.status}`)
+    data.value = await res.json()
+  } catch (e) {
+    error.value = 'Impossible de charger les ressources.'
+    console.error(e)
+  } finally {
+    loading.value = false
   }
-]
+})
 
 const colorMap = {
   blue: {
@@ -417,12 +64,26 @@ const colorMap = {
   }
 }
 
+const specialtyMeta = {
+  'MF':   { color: 'blue',   icon: '∑', shortName: 'Math. Fond.' },
+  'MA':   { color: 'green',  icon: '∫', shortName: 'Math. App.' },
+  'PAAC': { color: 'purple', icon: 'π', shortName: 'PAAC' },
+}
+
+const specialties = computed(() =>
+  data.value?.specialties?.map(sp => ({
+    ...sp,
+    id: sp.id.toLowerCase(),
+    ...(specialtyMeta[sp.id] || { color: 'blue', icon: '∑', shortName: sp.id }),
+  })) ?? []
+)
+
 const activeSpecialty = ref(null)
-const activeSemester = ref('S5')
-const openSubject = ref(null)
+const activeSemester  = ref('S5')
+const openSubject     = ref(null)
 
 const currentSpecialty = computed(() =>
-  specialties.find(s => s.id === activeSpecialty.value)
+  specialties.value.find(s => s.id === activeSpecialty.value)
 )
 
 const currentSemester = computed(() => {
@@ -441,16 +102,15 @@ const toggleSubject = (id) => {
 }
 
 const typeColor = (type) => {
-  return type === 'Cours'
-    ? 'bg-blue-100 dark:bg-blue-900 text-blue-700 dark:text-blue-300'
-    : 'bg-green-100 dark:bg-green-900 text-green-700 dark:text-green-300'
+  if (type === 'Cours')  return 'bg-blue-100 dark:bg-blue-900 text-blue-700 dark:text-blue-300'
+  if (type === 'Examen') return 'bg-orange-100 dark:bg-orange-900 text-orange-700 dark:text-orange-300'
+  return 'bg-green-100 dark:bg-green-900 text-green-700 dark:text-green-300'
 }
 
 const c = computed(() =>
   currentSpecialty.value ? colorMap[currentSpecialty.value.color] : null
 )
 </script>
-
 <template>
   <div>
     <!-- Hero -->
@@ -499,6 +159,23 @@ const c = computed(() =>
             <strong>Avertissement :</strong> Ces documents servent uniquement de support complémentaire aux cours magistraux et TD, mais ne les remplacent pas.
           </p>
         </div>
+
+        <!-- Loading -->
+        <div v-if="loading" class="flex items-center justify-center py-20 gap-3 text-muted-foreground">
+          <svg class="w-5 h-5 animate-spin" fill="none" viewBox="0 0 24 24">
+            <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"/>
+            <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8v8H4z"/>
+          </svg>
+          <span class="text-sm">Chargement des ressources…</span>
+        </div>
+
+        <!-- Error -->
+        <div v-else-if="error" class="flex items-start gap-3 bg-red-50 dark:bg-red-950 border border-red-300 dark:border-red-700 rounded-xl p-4">
+          <span class="text-xl flex-shrink-0">❌</span>
+          <p class="text-sm text-red-800 dark:text-red-200">{{ error }}</p>
+        </div>
+
+        <template v-else-if="data">
 
         <!-- Specialty selection -->
         <div class="mb-10">
@@ -651,6 +328,8 @@ const c = computed(() =>
           <div class="text-5xl mb-4">👆</div>
           <p class="text-lg font-medium">Sélectionnez une spécialité ci-dessus pour voir les ressources.</p>
         </div>
+
+        </template><!-- end v-else-if="data" -->
 
         <!-- Navigate to other levels -->
         <div class="mt-16 pt-10 border-t border-border">

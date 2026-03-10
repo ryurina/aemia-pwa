@@ -1,0 +1,114 @@
+{
+    "algebre": [
+        {
+            "id": 1,
+            "name": "algebre-12.pdf",
+            "path": "/static/ressources/l1/s1/algebre_lineaire/algebre-12.pdf"
+        }
+    ],
+    "analyse": [
+        {
+            "id": 1,
+            "name": "ANALYSE-2023-2024.pdf",
+            "path": "/static/ressources/l1/s1/analyse_de_base/ANALYSE-2023-2024.pdf"
+        },
+        {
+            "id": 2,
+            "name": "ANALYSE-SUITES-2023-2024.pdf",
+            "path": "/static/ressources/l1/s1/analyse_de_base/ANALYSE-SUITES-2023-2024.pdf"
+        }
+    ],
+    "geometrie": [
+        {
+            "id": 1,
+            "name": "",
+            "path": ""
+        }
+    ],
+    "proba_stats": [
+        {
+            "id": 1,
+            "name": "TD-S1-STAT.pdf",
+            "path": "/static/ressources/l1/s1/proba_stats/TD-S1-STAT.pdf"
+        },
+        {
+            "id": 2,
+            "name": "TD-STAT-S1.pdf",
+            "path": "/static/ressources/l1/s1/proba_stats/TD-STAT-S1.pdf"
+        },
+        {
+            "id": 3,
+            "name": "TD-STAT-S2.pdf",
+            "path": "/static/ressources/l1/s1/proba_stats/TD-STAT-S2.pdf"
+        }
+    ],
+    "physique": [
+        {
+            "id": 1,
+            "name": "ED-DYNAMIQUE-DU-POINT-2023-2024-2.pdf",
+            "path": "/static/ressources/l1/s1/physique/ED-DYNAMIQUE-DU-POINT-2023-2024-2.pdf"
+        },
+        {
+            "id": 2,
+            "name": "ED-Mécanique-série-n1-Rappels-de-Mathematiques-2023-24.pdf",
+            "path": "/static/ressources/l1/s1/physique/ED-Mécanique-série-n1-Rappels-de-Mathematiques-2023-24.pdf"
+        },
+        {
+            "id": 3,
+            "name": "phys.pdf",
+            "path": "/static/ressources/l1/s1/physique/phys.pdf"
+        }
+    ],
+    "ntic": [
+        {
+            "id": 1,
+            "name": "COURS_INFORMATIQUE_L1-VF-1.pdf",
+            "path": "/static/ressources/l1/s1/ntic/COURS_INFORMATIQUE_L1-VF-1.pdf"
+        },
+        {
+            "id": 2,
+            "name": "ED-Français_Doc-étudiants_S1-2024.pdf",
+            "path": "/static/ressources/l1/s1/ntic/ED-Français_Doc-étudiants_S1-2024.pdf"
+        },
+        {
+            "id": 3,
+            "name": "EXERCICES_LOGIQUE.pdf",
+            "path": "/static/ressources/l1/s1/ntic/EXERCICES_LOGIQUE.pdf"
+        },
+        {
+            "id": 4,
+            "name": "Indication_Exercice_Informatique.pdf",
+            "path": "/static/ressources/l1/s1/ntic/Indication_Exercice_Informatique.pdf"
+        },
+        {
+            "id": 5,
+            "name": "logique.pdf",
+            "path": "/static/ressources/l1/s1/ntic/logique.pdf"
+        },
+        {
+            "id": 6,
+            "name": "MON_COURS_A_MOI_LOGIQUE_COMBINATOIRE.pdf",
+            "path": "/static/ressources/l1/s1/ntic/MON_COURS_A_MOI_LOGIQUE_COMBINATOIRE.pdf"
+        },
+        {
+            "id": 7,
+            "name": "TD_COMMUN_ALGO_C_PYTHON.pdf",
+            "path": "/static/ressources/l1/s1/ntic/TD_COMMUN_ALGO_C_PYTHON.pdf"
+        },
+        {
+            "id": 8,
+            "name": "TD_CORIGES_INFORMATIQUES_L1.pdf",
+            "path": "/static/ressources/l1/s1/ntic/TD_CORIGES_INFORMATIQUES_L1.pdf"
+        },
+        {
+            "id": 9,
+            "name": "TD_INFORMATIQUE-1.pdf",
+            "path": "/static/ressources/l1/s1/ntic/TD_INFORMATIQUE-1.pdf"
+        },
+        {
+            "id": 10,
+            "name": "TD_N3_INFO.pdf",
+            "path": "/static/ressources/l1/s1/ntic/TD_N3_INFO.pdf"
+        }
+    ]
+}

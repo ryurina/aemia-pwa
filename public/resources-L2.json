@@ -11,37 +11,93 @@
           "resources": [
             {
               "id": 1,
-              "title": "Cours Algèbre Linéaire II S3",
-              "type": "PDF",
-              "url": "/resources/L2/S3/algebre-lineaire-2/cours.pdf",
-              "description": "Approfondissement de l'algèbre linéaire."
+              "title": "Espace Quotient 2021-22",
+              "type": "Cours",
+              "url": "/ressources/l2/s3/algebre/espace_quotient_2021-22_S3-1.pdf",
+              "description": "Espace quotient, semestre 3."
             },
             {
               "id": 2,
-              "title": "TD Algèbre Linéaire II S3",
-              "type": "PDF",
-              "url": "/resources/L2/S3/algebre-lineaire-2/td.pdf",
-              "description": "Travaux dirigés d'algèbre linéaire II."
+              "title": "Réduction de Matrice 2021-22",
+              "type": "Cours",
+              "url": "/ressources/l2/s3/algebre/reduction_matrice_2021_22.pdf",
+              "description": "Réduction des matrices."
+            },
+            {
+              "id": 3,
+              "title": "TD Algèbre S3 — Exercice 1 (déc. 2021)",
+              "type": "TD",
+              "url": "/ressources/l2/s3/algebre/td/td_S3ex1_algebre_dec_21.pdf",
+              "description": "Travaux dirigés d'algèbre, exercice 1."
+            },
+            {
+              "id": 4,
+              "title": "TD Algèbre S3 — Exercice 2 (jan. 2022)",
+              "type": "TD",
+              "url": "/ressources/l2/s3/algebre/td/td_S3alg_ex2_jan_22.pdf",
+              "description": "Travaux dirigés d'algèbre, exercice 2."
+            },
+            {
+              "id": 5,
+              "title": "Examen Algèbre S3",
+              "type": "Examen",
+              "url": "/ressources/l2/s3/algebre/exam_algebre_s3.jpg",
+              "description": "Sujet d'examen d'algèbre S3."
+            },
+            {
+              "id": 6,
+              "title": "Examen Rattrapage Algèbre S3",
+              "type": "Examen",
+              "url": "/ressources/l2/s3/algebre/exam_rattrapage_algebre_s3.jpg",
+              "description": "Sujet de rattrapage d'algèbre S3."
             }
           ]
         },
         {
           "id": "s3-topologie",
-          "name": "Topologie d'un espace métrique - Cas de Rⁿ",
+          "name": "Topologie d'un espace métrique — Cas de Rⁿ",
           "resources": [
             {
-              "id": 3,
-              "title": "Cours Topologie S3",
-              "type": "PDF",
-              "url": "/resources/L2/S3/topologie/cours.pdf",
-              "description": "Topologie d'un espace métrique, cas de Rⁿ."
+              "id": 7,
+              "title": "Note de Cours Analyse S3",
+              "type": "Cours",
+              "url": "/ressources/l2/s3/topo/note_de_cours_Analyse_S3.pdf",
+              "description": "Notes de cours d'analyse et topologie S3."
             },
             {
-              "id": 4,
+              "id": 8,
+              "title": "Topologie — Nier & Iftimie",
+              "type": "Cours",
+              "url": "/ressources/l2/s3/topo/topologie_nier_iftimie.pdf",
+              "description": "Référence bibliographique de topologie."
+            },
+            {
+              "id": 9,
               "title": "TD Topologie S3",
-              "type": "PDF",
-              "url": "/resources/L2/S3/topologie/td.pdf",
+              "type": "TD",
+              "url": "/ressources/l2/s3/topo/td/TD_Topologie.pdf",
               "description": "Travaux dirigés de topologie."
+            },
+            {
+              "id": 10,
+              "title": "TD 2 Topologie",
+              "type": "TD",
+              "url": "/ressources/l2/s3/topo/td/td_2_topologie.pdf",
+              "description": "Série 2 de travaux dirigés de topologie."
+            },
+            {
+              "id": 11,
+              "title": "TD 3 Topologie",
+              "type": "TD",
+              "url": "/ressources/l2/s3/topo/td/td_3_topologie.pdf",
+              "description": "Série 3 de travaux dirigés de topologie."
+            },
+            {
+              "id": 12,
+              "title": "Examen Espace Métrique S3",
+              "type": "Examen",
+              "url": "/ressources/l2/s3/topo/exam_espace_metrique_s3.jpg",
+              "description": "Sujet d'examen de topologie S3."
             }
           ]
         },
@@ -50,18 +106,39 @@
           "name": "Géométrie dans Rⁿ et Applications Différentiables",
           "resources": [
             {
-              "id": 5,
-              "title": "Cours Géométrie dans Rⁿ S3",
-              "type": "PDF",
-              "url": "/resources/L2/S3/geometrie-applications/cours.pdf",
-              "description": "Géométrie dans Rⁿ et applications différentiables."
+              "id": 13,
+              "title": "Géométrie",
+              "type": "Cours",
+              "url": "/ressources/l2/s3/geometrie/Geometrie.pdf",
+              "description": "Cours de géométrie dans Rⁿ."
             },
             {
-              "id": 6,
-              "title": "TD Géométrie dans Rⁿ S3",
-              "type": "PDF",
-              "url": "/resources/L2/S3/geometrie-applications/td.pdf",
-              "description": "Travaux dirigés de géométrie dans Rⁿ."
+              "id": 14,
+              "title": "Fonctions à 2 Variables",
+              "type": "Cours",
+              "url": "/ressources/l2/s3/geometrie/Fonction_a_2_var.pdf",
+              "description": "Applications différentiables, fonctions à 2 variables."
+            },
+            {
+              "id": 15,
+              "title": "TD Géométrie S3 (2020)",
+              "type": "TD",
+              "url": "/ressources/l2/s3/geometrie/td/TD-Geometrie-S3_2020.pdf",
+              "description": "Travaux dirigés de géométrie S3, 2020."
+            },
+            {
+              "id": 16,
+              "title": "TD Géométrie S3",
+              "type": "TD",
+              "url": "/ressources/l2/s3/geometrie/td/Td_Geometrie_S3.pdf",
+              "description": "Travaux dirigés de géométrie S3."
+            },
+            {
+              "id": 17,
+              "title": "Examen Géométrie S3",
+              "type": "Examen",
+              "url": "/ressources/l2/s3/geometrie/exam_geom_s3.jpg",
+              "description": "Sujet d'examen de géométrie S3."
             }
           ]
         },
@@ -70,38 +147,80 @@
           "name": "Probabilité et Variables Aléatoires",
           "resources": [
             {
-              "id": 7,
-              "title": "Cours Probabilité et Variables Aléatoires S3",
-              "type": "PDF",
-              "url": "/resources/L2/S3/proba-variables-aleatoires/cours.pdf",
-              "description": "Probabilités et variables aléatoires."
+              "id": 18,
+              "title": "Cours Probabilité L2",
+              "type": "Cours",
+              "url": "/ressources/l2/s3/proba/Cours_proba_L2.pdf",
+              "description": "Cours de probabilités L2."
             },
             {
-              "id": 8,
-              "title": "TD Probabilité et Variables Aléatoires S3",
-              "type": "PDF",
-              "url": "/resources/L2/S3/proba-variables-aleatoires/td.pdf",
-              "description": "Exercices de probabilités et variables aléatoires."
+              "id": 19,
+              "title": "Aide-mémoire Probabilités & Stats",
+              "type": "Cours",
+              "url": "/ressources/l2/s3/proba/aide_memoire_proba_stats.pdf",
+              "description": "Aide-mémoire de probabilités et statistiques."
+            },
+            {
+              "id": 20,
+              "title": "TD Probabilités S3",
+              "type": "TD",
+              "url": "/ressources/l2/s3/proba/td/td_proba_s3.pdf",
+              "description": "Travaux dirigés de probabilités S3."
+            },
+            {
+              "id": 21,
+              "title": "TD 2 Probabilités",
+              "type": "TD",
+              "url": "/ressources/l2/s3/proba/td/td_2_probabilite.pdf",
+              "description": "Série 2 de travaux dirigés de probabilités."
+            },
+            {
+              "id": 22,
+              "title": "TD EI Probabilités",
+              "type": "TD",
+              "url": "/ressources/l2/s3/proba/td/EI.pdf",
+              "description": "Épreuve intermédiaire de probabilités."
+            },
+            {
+              "id": 23,
+              "title": "Examen Variables Aléatoires S3",
+              "type": "Examen",
+              "url": "/ressources/l2/s3/proba/exam_var_probab_s3.jpg",
+              "description": "Sujet d'examen de variables aléatoires S3."
             }
           ]
         },
         {
           "id": "s3-calcul-numerique-algo",
-          "name": "Introduction au Calcul Numérique et Algo",
+          "name": "Introduction au Calcul Numérique et Algorithmique",
           "resources": [
             {
-              "id": 9,
-              "title": "Cours Calcul Numérique et Algo S3",
-              "type": "PDF",
-              "url": "/resources/L2/S3/calcul-numerique-algo/cours.pdf",
-              "description": "Introduction au calcul numérique et algorithmique."
+              "id": 24,
+              "title": "Chapitre 2 — Informatique",
+              "type": "Cours",
+              "url": "/ressources/l2/s3/info/Chapitre2_info.pdf",
+              "description": "Cours d'informatique et algorithmique, chapitre 2."
             },
             {
-              "id": 10,
-              "title": "TD Calcul Numérique et Algo S3",
-              "type": "PDF",
-              "url": "/resources/L2/S3/calcul-numerique-algo/td.pdf",
-              "description": "Travaux dirigés de calcul numérique."
+              "id": 25,
+              "title": "Préparatifs et Conseils",
+              "type": "Cours",
+              "url": "/ressources/l2/s3/info/Preparatifs_et _conseils.pdf",
+              "description": "Préparatifs et conseils pour le cours."
+            },
+            {
+              "id": 26,
+              "title": "TD Maths Info S3",
+              "type": "TD",
+              "url": "/ressources/l2/s3/info/td/TD_mathsInfo.pdf",
+              "description": "Travaux dirigés de mathématiques et informatique."
+            },
+            {
+              "id": 27,
+              "title": "Examen Informatique S3",
+              "type": "Examen",
+              "url": "/ressources/l2/s3/info/exam_info_s3.jpg",
+              "description": "Sujet d'examen d'informatique S3."
             }
           ]
         },
@@ -110,18 +229,18 @@
           "name": "Électricité",
           "resources": [
             {
-              "id": 11,
-              "title": "Cours Électricité S3",
-              "type": "PDF",
-              "url": "/resources/L2/S3/electricite/cours.pdf",
-              "description": "Cours d'électricité du semestre 3."
+              "id": 28,
+              "title": "Cours d'Électricité S3 Mathématiques",
+              "type": "Cours",
+              "url": "/ressources/l2/s3/elec/Cours_d_electricite_de_S3_Mathematique.pdf",
+              "description": "Cours complet d'électricité pour les mathématiciens, S3."
             },
             {
-              "id": 12,
-              "title": "TD Électricité S3",
-              "type": "PDF",
-              "url": "/resources/L2/S3/electricite/td.pdf",
-              "description": "Travaux dirigés d'électricité."
+              "id": 29,
+              "title": "Examen Électricité S3",
+              "type": "Examen",
+              "url": "/ressources/l2/s3/elec/exam_elec_s3.jpg",
+              "description": "Sujet d'examen d'électricité S3."
             }
           ]
         },
@@ -130,18 +249,74 @@
           "name": "Mécanique Générale",
           "resources": [
             {
-              "id": 13,
-              "title": "Cours Mécanique Générale S3",
-              "type": "PDF",
-              "url": "/resources/L2/S3/mecanique-generale/cours.pdf",
-              "description": "Mécanique générale du semestre 3."
+              "id": 30,
+              "title": "Cours Mécanique S3 Maths",
+              "type": "Cours",
+              "url": "/ressources/l2/s3/meca/Mecanique_Cours_S3_Maths.pdf",
+              "description": "Cours complet de mécanique générale S3."
             },
             {
-              "id": 14,
-              "title": "TD Mécanique Générale S3",
-              "type": "PDF",
-              "url": "/resources/L2/S3/mecanique-generale/td.pdf",
-              "description": "Travaux dirigés de mécanique générale."
+              "id": 31,
+              "title": "Chapitre 5 — Cinétique",
+              "type": "Cours",
+              "url": "/ressources/l2/s3/meca/Chap_5_Cinetique.pdf",
+              "description": "Cinétique du solide."
+            },
+            {
+              "id": 32,
+              "title": "À Retenir — Mécanique Solide (Cinématique & Cinétique)",
+              "type": "Cours",
+              "url": "/ressources/l2/s3/meca/A_RETENIR_Meca_solide_Cinematique_et_cinetique.pdf",
+              "description": "Résumé des points clés de mécanique du solide."
+            },
+            {
+              "id": 33,
+              "title": "Matrice d'Inertie — Solides Usuels",
+              "type": "Cours",
+              "url": "/ressources/l2/s3/meca/matrice_Inertie_solide_usuel.pdf",
+              "description": "Matrices d'inertie des solides usuels."
+            },
+            {
+              "id": 34,
+              "title": "Système de Coordonnées (Plus)",
+              "type": "Cours",
+              "url": "/ressources/l2/s3/meca/Systeme_coordonnees_Plus.pdf",
+              "description": "Systèmes de coordonnées avancés."
+            },
+            {
+              "id": 35,
+              "title": "TD Exemple & Illustration — Cours Mécanique S3",
+              "type": "TD",
+              "url": "/ressources/l2/s3/meca/td_Exemple_illustration_Cours_Meca_S3_Maths.pdf",
+              "description": "Exemples illustratifs du cours de mécanique."
+            },
+            {
+              "id": 36,
+              "title": "TD Mécanique Générale S3 — Cinétique MI 2021-22",
+              "type": "TD",
+              "url": "/ressources/l2/s3/meca/td_TD_MECA_GENE_S3_Cinetique_MI_2021_2022.pdf",
+              "description": "TD de mécanique générale S3, cinétique."
+            },
+            {
+              "id": 37,
+              "title": "TD Problème Cinétique S3",
+              "type": "TD",
+              "url": "/ressources/l2/s3/meca/td_Probleme_cinetique_S3_maths.pdf",
+              "description": "Problème de cinétique S3."
+            },
+            {
+              "id": 38,
+              "title": "TD Corrigés Problème Cinétique S3",
+              "type": "TD",
+              "url": "/ressources/l2/s3/meca/td_Corriges_probleme_cinetique_S3_MATHS.pdf",
+              "description": "Corrigés du problème de cinétique S3."
+            },
+            {
+              "id": 39,
+              "title": "Examen Mécanique Générale S3",
+              "type": "Examen",
+              "url": "/ressources/l2/s3/meca/exam_mecanique_g_s3.jpg",
+              "description": "Sujet d'examen de mécanique générale S3."
             }
           ]
         },
@@ -150,18 +325,32 @@
           "name": "Optique",
           "resources": [
             {
-              "id": 15,
-              "title": "Cours Optique S3",
-              "type": "PDF",
-              "url": "/resources/L2/S3/optique/cours.pdf",
-              "description": "Cours d'optique du semestre 3."
+              "id": 40,
+              "title": "Cours Optique Géométrique",
+              "type": "Cours",
+              "url": "/ressources/l2/s3/optique/Cours_Optique_Géométrique.pdf",
+              "description": "Cours complet d'optique géométrique."
             },
             {
-              "id": 16,
-              "title": "TD Optique S3",
-              "type": "PDF",
-              "url": "/resources/L2/S3/optique/td.pdf",
-              "description": "Travaux dirigés d'optique."
+              "id": 41,
+              "title": "Contenus du Cours Optique Géométrique — Maths 2021",
+              "type": "Cours",
+              "url": "/ressources/l2/s3/optique/CONTENUS_DU_COURS_OPTIQUE_GEOMETRIQUE_PARCOURS_MATHS_2021.pdf",
+              "description": "Plan et contenus du cours d'optique géométrique."
+            },
+            {
+              "id": 42,
+              "title": "TD Optique Géométrique S3 2022",
+              "type": "TD",
+              "url": "/ressources/l2/s3/optique/td/TD_EC_Optique_Geometrique_S3_Maths_2022.pdf",
+              "description": "Travaux dirigés d'optique géométrique S3."
+            },
+            {
+              "id": 43,
+              "title": "Examen Optique Géométrique S3",
+              "type": "Examen",
+              "url": "/ressources/l2/s3/optique/exam_optique_geometrique_s3.jpg",
+              "description": "Sujet d'examen d'optique géométrique S3."
             }
           ]
         }
@@ -172,42 +361,36 @@
       "name": "Semestre 4",
       "subjects": [
         {
-          "id": "s4-systeme-eq-diff",
-          "name": "Système d'Équations Différentielles",
-          "resources": [
-            {
-              "id": 17,
-              "title": "Cours Système d'Équations Différentielles S4",
-              "type": "PDF",
-              "url": "/resources/L2/S4/systeme-eq-diff/cours.pdf",
-              "description": "Systèmes d'équations différentielles."
-            },
-            {
-              "id": 18,
-              "title": "TD Système d'Équations Différentielles S4",
-              "type": "PDF",
-              "url": "/resources/L2/S4/systeme-eq-diff/td.pdf",
-              "description": "Travaux dirigés sur les systèmes d'équations différentielles."
-            }
-          ]
-        },
-        {
           "id": "s4-espace-euclidien-hermitien",
           "name": "Espace Euclidien et Hermitien",
           "resources": [
             {
-              "id": 19,
-              "title": "Cours Espace Euclidien et Hermitien S4",
-              "type": "PDF",
-              "url": "/resources/L2/S4/espace-euclidien-hermitien/cours.pdf",
-              "description": "Espaces euclidiens et hermitiens."
+              "id": 44,
+              "title": "Euclidien & Hermitien 2021-22",
+              "type": "Cours",
+              "url": "/ressources/l2/s4/Algebre/euclidien_hermitien_2021_22.pdf",
+              "description": "Cours sur les espaces euclidiens et hermitiens."
             },
             {
-              "id": 20,
-              "title": "TD Espace Euclidien et Hermitien S4",
-              "type": "PDF",
-              "url": "/resources/L2/S4/espace-euclidien-hermitien/td.pdf",
-              "description": "Travaux dirigés sur les espaces euclidiens."
+              "id": 45,
+              "title": "Formes Quadratiques 2021-22",
+              "type": "Cours",
+              "url": "/ressources/l2/s4/Algebre/formequadrev_2021_22.pdf",
+              "description": "Formes quadratiques et réduction."
+            },
+            {
+              "id": 46,
+              "title": "TD Algèbre S4 — Exercice 2021-22",
+              "type": "TD",
+              "url": "/ressources/l2/s4/Algebre/td/td_S4_ex_2021_22.pdf",
+              "description": "Travaux dirigés d'algèbre S4."
+            },
+            {
+              "id": 47,
+              "title": "Examen Algèbre S4",
+              "type": "Examen",
+              "url": "/ressources/l2/s4/Algebre/exam_algebre.pdf",
+              "description": "Sujet d'examen d'algèbre S4."
             }
           ]
         },
@@ -216,58 +399,18 @@
           "name": "Séries et Intégrales",
           "resources": [
             {
-              "id": 21,
-              "title": "Cours Séries et Intégrales S4",
-              "type": "PDF",
-              "url": "/resources/L2/S4/series-integrales/cours.pdf",
-              "description": "Séries numériques et intégrales."
+              "id": 48,
+              "title": "Analyse 2 — Semestre 4",
+              "type": "Cours",
+              "url": "/ressources/l2/s4/Analyse/Analyse_2_semestre_4.pdf",
+              "description": "Cours d'analyse 2 : séries et intégrales."
             },
             {
-              "id": 22,
-              "title": "TD Séries et Intégrales S4",
-              "type": "PDF",
-              "url": "/resources/L2/S4/series-integrales/td.pdf",
-              "description": "Travaux dirigés sur les séries et intégrales."
-            }
-          ]
-        },
-        {
-          "id": "s4-geometrie-surfaces",
-          "name": "Géométrie des Surfaces",
-          "resources": [
-            {
-              "id": 23,
-              "title": "Cours Géométrie des Surfaces S4",
-              "type": "PDF",
-              "url": "/resources/L2/S4/geometrie-surfaces/cours.pdf",
-              "description": "Géométrie différentielle des surfaces."
-            },
-            {
-              "id": 24,
-              "title": "TD Géométrie des Surfaces S4",
-              "type": "PDF",
-              "url": "/resources/L2/S4/geometrie-surfaces/td.pdf",
-              "description": "Travaux dirigés de géométrie des surfaces."
-            }
-          ]
-        },
-        {
-          "id": "s4-loi-proba-tests",
-          "name": "Loi des Probabilités et Tests",
-          "resources": [
-            {
-              "id": 25,
-              "title": "Cours Loi des Probabilités et Tests S4",
-              "type": "PDF",
-              "url": "/resources/L2/S4/loi-proba-tests/cours.pdf",
-              "description": "Lois de probabilités et tests statistiques."
-            },
-            {
-              "id": 26,
-              "title": "TD Loi des Probabilités et Tests S4",
-              "type": "PDF",
-              "url": "/resources/L2/S4/loi-proba-tests/td.pdf",
-              "description": "Travaux dirigés sur les tests statistiques."
+              "id": 49,
+              "title": "Examen Séries et Intégrales",
+              "type": "Examen",
+              "url": "/ressources/l2/s4/Analyse/exam_serie_integrale.pdf",
+              "description": "Sujet d'examen de séries et intégrales S4."
             }
           ]
         },
@@ -276,38 +419,72 @@
           "name": "Calcul Numérique et Algorithmique",
           "resources": [
             {
-              "id": 27,
-              "title": "Cours Calcul Numérique et Algorithmique S4",
-              "type": "PDF",
-              "url": "/resources/L2/S4/calcul-numerique-algo/cours.pdf",
-              "description": "Approfondissement du calcul numérique et algorithmique."
+              "id": 50,
+              "title": "Méthodes Numériques",
+              "type": "Cours",
+              "url": "/ressources/l2/s4/Calc_num/methode_numerique.pdf",
+              "description": "Cours complet de méthodes numériques."
             },
             {
-              "id": 28,
-              "title": "TD Calcul Numérique et Algorithmique S4",
-              "type": "PDF",
-              "url": "/resources/L2/S4/calcul-numerique-algo/td.pdf",
-              "description": "Travaux dirigés de calcul numérique et algorithmique."
+              "id": 51,
+              "title": "Chapitre : Zéros de Fonctions",
+              "type": "Cours",
+              "url": "/ressources/l2/s4/Calc_num/ch_zeros.pdf",
+              "description": "Calcul des zéros de fonctions."
+            },
+            {
+              "id": 52,
+              "title": "Examen Calcul Numérique S4",
+              "type": "Examen",
+              "url": "/ressources/l2/s4/Calc_num/exam_calc_num.pdf",
+              "description": "Sujet d'examen de calcul numérique S4."
             }
           ]
         },
         {
-          "id": "s4-thermodynamique",
-          "name": "Thermodynamique Physique Statistique",
+          "id": "s4-geometrie-surfaces",
+          "name": "Géométrie des Surfaces",
           "resources": [
             {
-              "id": 29,
-              "title": "Cours Thermodynamique Physique Statistique S4",
-              "type": "PDF",
-              "url": "/resources/L2/S4/thermodynamique/cours.pdf",
-              "description": "Thermodynamique et physique statistique."
+              "id": 53,
+              "title": "Notes — Formes Différentielles",
+              "type": "Cours",
+              "url": "/ressources/l2/s4/geom/notes-formes-differentielles.pdf",
+              "description": "Notes de cours sur les formes différentielles."
             },
             {
-              "id": 30,
-              "title": "TD Thermodynamique Physique Statistique S4",
-              "type": "PDF",
-              "url": "/resources/L2/S4/thermodynamique/td.pdf",
-              "description": "Travaux dirigés de thermodynamique."
+              "id": 54,
+              "title": "TD Géométrie S4",
+              "type": "TD",
+              "url": "/ressources/l2/s4/geom/td/TD_GEOMETRIE_S4.pdf",
+              "description": "Travaux dirigés de géométrie S4."
+            },
+            {
+              "id": 55,
+              "title": "Examen Géométrie S4",
+              "type": "Examen",
+              "url": "/ressources/l2/s4/geom/exam_geometrie.pdf",
+              "description": "Sujet d'examen de géométrie S4."
+            }
+          ]
+        },
+        {
+          "id": "s4-loi-proba-tests",
+          "name": "Loi des Probabilités et Tests",
+          "resources": [
+            {
+              "id": 56,
+              "title": "TD Probabilités S4 — Série 1",
+              "type": "TD",
+              "url": "/ressources/l2/s4/proba/Td_Probabilite_S4_Serie_No1.pdf",
+              "description": "Série 1 de travaux dirigés de probabilités S4."
+            },
+            {
+              "id": 57,
+              "title": "TD Estimation — Série 2",
+              "type": "TD",
+              "url": "/ressources/l2/s4/proba/td_estimation_no_2.pdf",
+              "description": "Série 2 : estimation et tests statistiques."
             }
           ]
         },
@@ -316,18 +493,108 @@
           "name": "Mécanique Générale",
           "resources": [
             {
-              "id": 31,
-              "title": "Cours Mécanique Générale S4",
-              "type": "PDF",
-              "url": "/resources/L2/S4/mecanique-generale/cours.pdf",
-              "description": "Mécanique générale du semestre 4."
+              "id": 58,
+              "title": "Chapitre 6 — Dynamique",
+              "type": "Cours",
+              "url": "/ressources/l2/s4/MECA2022/Chapitre_6_Dynamique.pdf",
+              "description": "Dynamique du solide, chapitre 6."
             },
             {
-              "id": 32,
-              "title": "TD Mécanique Générale S4",
-              "type": "PDF",
-              "url": "/resources/L2/S4/mecanique-generale/td.pdf",
-              "description": "Travaux dirigés de mécanique générale."
+              "id": 59,
+              "title": "À Retenir — Mécanique Solide Dynamique",
+              "type": "Cours",
+              "url": "/ressources/l2/s4/MECA2022/A_RETENIR_Meca_solide_Dynamique.pdf",
+              "description": "Résumé des points clés de dynamique."
+            },
+            {
+              "id": 60,
+              "title": "TD Mécanique Générale S4 — Cinétique & Dynamique 2022",
+              "type": "TD",
+              "url": "/ressources/l2/s4/MECA2022/td/td_TD_MECA_GENE_S4_Maths_Cinetique_Dynamique_2022.pdf",
+              "description": "TD de mécanique générale S4."
+            },
+            {
+              "id": 61,
+              "title": "TD Corrigé — Problème 3 Dynamique 2022",
+              "type": "TD",
+              "url": "/ressources/l2/s4/MECA2022/td/td_Corrige_Probleme_3_TD_MECA_GENE_S4_Maths_Dynamique_2022.pdf",
+              "description": "Corrigé du problème 3 de dynamique S4."
+            },
+            {
+              "id": 62,
+              "title": "TD Corrigé — Dynamique du Solide 2020",
+              "type": "TD",
+              "url": "/ressources/l2/s4/MECA2022/td/td_Corrige_Probleme_dynamique_du_solide_2020.pdf",
+              "description": "Corrigé du problème de dynamique du solide 2020."
+            },
+            {
+              "id": 63,
+              "title": "TD Problème — Dynamique du Solide 2020",
+              "type": "TD",
+              "url": "/ressources/l2/s4/MECA2022/td/td_Probleme_Dynamique_du_solide_2020.pdf",
+              "description": "Problème de dynamique du solide 2020."
+            },
+            {
+              "id": 64,
+              "title": "Examen Mécanique S4",
+              "type": "Examen",
+              "url": "/ressources/l2/s4/MECA2022/exam_meca.pdf",
+              "description": "Sujet d'examen de mécanique générale S4."
+            },
+            {
+              "id": 65,
+              "title": "Examen Rattrapage Mécanique S4",
+              "type": "Examen",
+              "url": "/ressources/l2/s4/MECA2022/exam_meca_rattrapage.pdf",
+              "description": "Sujet de rattrapage de mécanique générale S4."
+            },
+            {
+              "id": 66,
+              "title": "TD Rattrapage Mécanique S4 — 2017",
+              "type": "TD",
+              "url": "/ressources/l2/s4/MECA2022/td/td_Examen_RATTRAPAGE_MECA_GENE_S4_Maths_2017.pdf",
+              "description": "TD rattrapage mécanique générale S4, 2017."
+            }
+          ]
+        },
+        {
+          "id": "s4-thermodynamique",
+          "name": "Thermodynamique Physique Statistique",
+          "resources": [
+            {
+              "id": 67,
+              "title": "Cours Thermodynamique Physique Statistique 2021-22",
+              "type": "Cours",
+              "url": "/ressources/l2/s4/thermo/Cours_thermo_phys_stat_2021_2022.pdf",
+              "description": "Cours complet de thermodynamique et physique statistique."
+            },
+            {
+              "id": 68,
+              "title": "Thermodynamique Physique Statistique — Maths S4",
+              "type": "Cours",
+              "url": "/ressources/l2/s4/thermo/Thermodynamique_Physique_Statistique_Maths_S4.pdf",
+              "description": "Cours de thermodynamique physique statistique pour Maths S4."
+            },
+            {
+              "id": 69,
+              "title": "TD Thermodynamique S4 — Partie I",
+              "type": "TD",
+              "url": "/ressources/l2/s4/thermo/TD_Thermodynamique_Physique_S4_Maths_Partie_I.pdf",
+              "description": "TD de thermodynamique physique S4, partie I."
+            },
+            {
+              "id": 70,
+              "title": "Examen Thermodynamique S4",
+              "type": "Examen",
+              "url": "/ressources/l2/s4/thermo/exam_thermo.pdf",
+              "description": "Sujet d'examen de thermodynamique S4."
+            },
+            {
+              "id": 71,
+              "title": "Examen Rattrapage Thermodynamique S4",
+              "type": "Examen",
+              "url": "/ressources/l2/s4/thermo/exam_thermo_rattrapage.pdf",
+              "description": "Sujet de rattrapage de thermodynamique S4."
             }
           ]
         }

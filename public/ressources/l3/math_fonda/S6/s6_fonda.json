@@ -1,0 +1,65 @@
+{
+    "methode_iter": [
+        {
+            "id": 1,
+            "name": "#",
+            "path": "#"
+        }
+    ],
+    "equadiff": [
+        {
+            "id": 1,
+            "name": "ch_equadiff.pdf",
+            "path": "/static/ressources/l3/math_appli/s5/equadiff/ch_equadiff.pdf"
+        },
+        {
+            "id": 2,
+            "name": "fic00165.pdf",
+            "path": "/static/ressources/l3/math_appli/s5/equadiff/fic00165.pdf"
+        },
+        {
+            "id": 3,
+            "name": "sol_TD4.pdf",
+            "path": "/static/ressources/l3/math_appli/s5/equadiff/sol_TD4.pdf"
+        },
+        {
+            "id": 4,
+            "name": "Devoir3_MVA013_cor_cle845e45.pdf",
+            "path": "/static/ressources/l3/math_appli/s5/equadiff/Devoir3_MVA013_cor_cle845e45.pdf"
+        }
+    ],
+    "integration": [
+        {
+            "id": 1,
+            "name": "Mesure-et-Integration_L3.pdf",
+            "path": "/static/ressources/l3/math_appli/s5/integration/Mesure-et-Integration_L3.pdf"
+        },
+        {
+            "id": 2,
+            "name": "fic00146.pdf",
+            "path": "/static/ressources/l3/math_appli/s5/integration/fic00146.pdf"
+        }
+    ],
+    "geom": [
+        {
+            "id": 1,
+            "name": "#",
+            "path": "#"
+        }
+    ],
+    "topo": [
+        {
+            "id": 1,
+            "name": "#",
+            "path": "#"
+        }
+    ],
+    "algebre": [
+        {
+            "id": 1,
+            "name": "#",
+            "path": "#"
+        }
+    ]
+
+}
