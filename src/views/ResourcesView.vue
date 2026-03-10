@@ -7,7 +7,7 @@ const levels = [
     name: 'Licence 1',
     route: '/ressources/L1',
     description: 'Fondamentaux scientifiques : mathématiques, physique, informatique et langues.',
-    icon: '🎓',
+    icon: '',
     color: 'blue',
   },
   {
@@ -15,7 +15,7 @@ const levels = [
     name: 'Licence 2',
     route: '/ressources/L2',
     description: 'Approfondissement en algèbre, topologie, physique et calcul numérique.',
-    icon: '📘',
+    icon: '',
     color: 'green',
   },
   {
@@ -23,7 +23,7 @@ const levels = [
     name: 'Licence 3',
     route: '/ressources/L3',
     description: 'Spécialisations avancées, projets et préparation au monde professionnel.',
-    icon: '🚀',
+    icon: '',
     color: 'purple',
   },
 ]
@@ -148,6 +148,5 @@ const colorMap = {
         </div>
       </div>
     </section>
-
   </div>
 </template>
