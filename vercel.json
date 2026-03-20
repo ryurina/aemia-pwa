@@ -1,11 +1,7 @@
 {
   "rewrites": [
     {
-      "source": "/resources/(.*)",
-      "destination": "/resources/$1"
-    },
-    {
-      "source": "/(.*)",
+      "source": "/((?!ressources/).*)",
       "destination": "/index.html"
     }
   ]
