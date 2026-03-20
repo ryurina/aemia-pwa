@@ -10,28 +10,24 @@ const stats = [
 
 const objectives = [
   {
-    keyword: 'Regrouper',
-    text: 'les étudiants de la Mention dans une seule organisation qui les représente sans discrimination.',
+    keyword: '',
+    text: 'Nous sommes une Association engagée à représenter et soutenir et accompagner les étudiants de la Mention Mathématiques et Informatique de l’Université d’Antananarivo. ',
   },
   {
-    keyword: 'Assurer',
-    text: 'le bien-être physique, moral, intellectuel, social, économique et académique de ses membres.',
+    keyword: '',
+    text: 'Nous sommes là pour coopérer activement avec la Mention Mathématiques et Informatique. ',
   },
   {
-    keyword: 'Organiser',
-    text: 'des activités diverses susceptibles de favoriser l\'esprit de groupe.',
-  },
-  {
-    keyword: 'Veiller',
-    text: 'à la représentation des membres aux différentes instances de l\'Université.',
+    keyword: '',
+    text: 'Nous sommes engagés à promouvoir les mathématiques et leur importance dans la communauté.   ',
   },
 ]
 
 const team = [
-  { role: 'Président',         name: 'À définir', description: 'Direction générale de l\'association' },
-  { role: 'Vice-Président',    name: 'À définir', description: 'Assistance à la direction' },
-  { role: 'Secrétaire Général',name: 'À définir', description: 'Gestion administrative' },
-  { role: 'Trésorier',         name: 'À définir', description: 'Gestion financière' },
+  { role: 'Président',         name: 'Mamy Lalaina ANDRIAMANANJARA', description: 'Direction générale de l\'association' },
+  { role: 'Vice-Président',    name: 'Andry Nirina RABEMANDA', description: 'Assistance à la direction' },
+  { role: 'Secrétaire Général',name: 'Zo Sarobidy NOMENJANAHARY', description: 'Gestion administrative' },
+  { role: 'Trésorier',         name: 'Miora Fanantenana ANDRIAMBOLAHARIMANITRA', description: 'Gestion financière' },
 ]
 </script>
 
