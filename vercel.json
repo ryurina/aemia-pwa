@@ -1,11 +1,5 @@
 {
   "rewrites": [
-    { "source": "/(.*)", "destination": "/index.html" }
-  ],
-  "headers": [
-    {
-      "source": "/resources/(.*)",
-      "headers": [{ "key": "Content-Type", "value": "application/pdf" }]
-    }
+    { "source": "/((?!ressources/).*)", "destination": "/index.html" }
   ]
 }
