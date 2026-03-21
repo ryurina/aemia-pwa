@@ -4,13 +4,8 @@
   ],
   "headers": [
     {
-<<<<<<< HEAD
-      "source": "/((?!ressources/).*)",
-      "destination": "/index.html"
-=======
-      "source": "/ressources/(.*)",
+      "source": "/resources/(.*)",
       "headers": [{ "key": "Content-Type", "value": "application/pdf" }]
->>>>>>> 0ec424d (vercel fix)
     }
   ]
 }
