@@ -13,7 +13,7 @@
               "id": 1,
               "title": "Cours d’Algèbre 1",
               "type": "PDF",
-              "url": "/ressources/l1/s1/algebre_lineaire/algebre-12.pdf",
+              "url": "https://pefguorhhtsjlabjwube.supabase.co/storage/v1/object/public/ressources/l1/s1/algebre_lineaire/algebre-12.pdf",
               "description": "algebre-12.pdf"
             }
           ]
@@ -26,14 +26,14 @@
               "id": 3,
               "title": "TD Analyse, Série No 1",
               "type": "PDF",
-              "url": "/ressources/l1/s1/analyse_de_base/ANALYSE-2023-2024.pdf",
+              "url": "https://pefguorhhtsjlabjwube.supabase.co/storage/v1/object/public/ressources/l1/s1/analyse_de_base/ANALYSE-2023-2024.pdf",
               "description": "ANALYSE-2023-2024.pdf"
             },
             {
               "id": 4,
               "title": "TD Analyse, Série No 2",
               "type": "PDF",
-              "url": "/ressources/l1/s1/analyse_de_base/ANALYSE-SUITES-2023-2024.pdf",
+              "url": "https://pefguorhhtsjlabjwube.supabase.co/storage/v1/object/public/ressources/l1/s1/analyse_de_base/ANALYSE-SUITES-2023-2024.pdf",
               "description": "ANALYSE-SUITES-2023-2024.pdf"
             }
           ]
@@ -46,7 +46,7 @@
               "id": 5,
               "title": "",
               "type": "PDF",
-              "url": "/ressources/l1/s1/geometrie/",
+              "url": "",
               "description": ""
             }
           ]
@@ -59,21 +59,21 @@
               "id": 7,
               "title": "TD-S1-STAT.pdf",
               "type": "PDF",
-              "url": "/ressources/l1/s1/proba_stats/TD-S1-STAT.pdf",
+              "url": "https://pefguorhhtsjlabjwube.supabase.co/storage/v1/object/public/ressources/l1/s1/proba_stats/TD-S1-STAT.pdf",
               "description": "TD-S1-STAT.pdf"
             },
             {
               "id": 8,
               "title": "TD-STAT-S1 Série n°01",
               "type": "PDF",
-              "url": "/ressources/l1/s1/proba_stats/TD-STAT-S1.pdf",
+              "url": "https://pefguorhhtsjlabjwube.supabase.co/storage/v1/object/public/ressources/l1/s1/proba_stats/TD-STAT-S1.pdf",
               "description": "TD-STAT-S1.pdf"
             },
             {
               "id": 9,
               "title": "TD-STAT-S1 Série n°02: Exercices sur les moyennes",
               "type": "PDF",
-              "url": "/ressources/l1/s1/proba_stats/TD-STAT-S2.pdf",
+              "url": "https://pefguorhhtsjlabjwube.supabase.co/storage/v1/object/public/ressources/l1/s1/proba_stats/TD-STAT-S2.pdf",
               "description": "TD-STAT-S2.pdf"
             }
           ]
@@ -86,21 +86,21 @@
               "id": 10,
               "title": "ED Mécanique: Série N°1",
               "type": "PDF",
-              "url": "/ressources/l1/s1/physique/ED-Mécanique-série-n1-Rappels-de-Mathematiques-2023-24.pdf",
+              "url": "https://pefguorhhtsjlabjwube.supabase.co/storage/v1/object/public/ressources/l1/s1/physique/ED-Mecanique-serie-n1-Rappels-de-Mathematiques-2023-24.pdf",
               "description": "ED-Mécanique-série-n1-Rappels-de-Mathematiques-2023-24.pdf"
             },
             {
               "id": 11,
               "title": "ED Mécanique: Série N°2",
               "type": "PDF",
-              "url": "/ressources/l1/s1/physique/phys.pdf",
+              "url": "https://pefguorhhtsjlabjwube.supabase.co/storage/v1/object/public/ressources/l1/s1/physique/phys.pdf",
               "description": "phys.pdf"
             },
             {
               "id": 12,
               "title": "ED DYNAMIQUE DU POINT",
               "type": "PDF",
-              "url": "/ressources/l1/s1/physique/ED-DYNAMIQUE-DU-POINT-2023-2024-2.pdf",
+              "url": "https://pefguorhhtsjlabjwube.supabase.co/storage/v1/object/public/ressources/l1/s1/physique/ED-DYNAMIQUE-DU-POINT-2023-2024-2.pdf",
               "description": "ED-DYNAMIQUE-DU-POINT-2023-2024-2.pdf"
             }
           ]
@@ -113,35 +113,35 @@
               "id": 13,
               "title": "Cours Informatique L1",
               "type": "PDF",
-              "url": "/ressources/l1/s1/ntic/COURS_INFORMATIQUE_L1-VF-1.pdf",
+              "url": "https://pefguorhhtsjlabjwube.supabase.co/storage/v1/object/public/ressources/l1/s1/ntic/COURS_INFORMATIQUE_L1-VF-1.pdf",
               "description": "COURS_INFORMATIQUE_L1-VF-1.pdf"
             },
             {
               "id": 14,
               "title": "ED Français",
               "type": "PDF",
-              "url": "/ressources/l1/s1/ntic/ED-Français_Doc-étudiants_S1-2024.pdf",
+              "url": "https://pefguorhhtsjlabjwube.supabase.co/storage/v1/object/public/ressources/l1/s1/ntic/ED-Francais_Doc-etudiants_S1-2024.pdf",
               "description": "ED-Français_Doc-étudiants_S1-2024.pdf"
             },
             {
               "id": 15,
               "title": "EXERCICES LOGIQUE",
               "type": "PDF",
-              "url": "/ressources/l1/s1/ntic/EXERCICES_LOGIQUE.pdf",
+              "url": "https://pefguorhhtsjlabjwube.supabase.co/storage/v1/object/public/ressources/l1/s1/ntic/EXERCICES_LOGIQUE.pdf",
               "description": "EXERCICES_LOGIQUE.pdf"
             },
             {
               "id": 16,
               "title": "TD Algo : C & Python",
               "type": "PDF",
-              "url": "/ressources/l1/s1/ntic/TD_COMMUN_ALGO_C_PYTHON.pdf",
+              "url": "https://pefguorhhtsjlabjwube.supabase.co/storage/v1/object/public/ressources/l1/s1/ntic/TD_COMMUN_ALGO_C_PYTHON.pdf",
               "description": "TD_COMMUN_ALGO_C_PYTHON.pdf"
             },
             {
               "id": 17,
               "title": "TD N3 INFO",
               "type": "PDF",
-              "url": "/ressources/l1/s1/ntic/TD_N3_INFO.pdf",
+              "url": "https://pefguorhhtsjlabjwube.supabase.co/storage/v1/object/public/ressources/l1/s1/ntic/TD_N3_INFO.pdf",
               "description": "TD_N3_INFO.pdf"
             }
           ]
@@ -160,14 +160,14 @@
               "id": 18,
               "title": "Cours Géométrie et Équations Différentielles S2",
               "type": "PDF",
-              "url": "/resources/L1/S2/geo-eq-diff/cours.pdf",
+              "url": "https://pefguorhhtsjlabjwube.supabase.co/storage/v1/object/public/ressources/L1/S2/geo-eq-diff/cours.pdf",
               "description": "Géométrie et introduction aux équations différentielles."
             },
             {
               "id": 19,
               "title": "TD Géométrie et Équations Différentielles S2",
               "type": "PDF",
-              "url": "/resources/L1/S2/geo-eq-diff/td.pdf",
+              "url": "https://pefguorhhtsjlabjwube.supabase.co/storage/v1/object/public/ressources/L1/S2/geo-eq-diff/td.pdf",
               "description": "Travaux dirigés de géométrie et équations différentielles."
             }
           ]
@@ -180,14 +180,14 @@
               "id": 20,
               "title": "Cours Physique S2",
               "type": "PDF",
-              "url": "/resources/L1/S2/physique/cours.pdf",
+              "url": "https://pefguorhhtsjlabjwube.supabase.co/storage/v1/object/public/ressources/L1/S2/physique/cours.pdf",
               "description": "Cours de physique du semestre 2."
             },
             {
               "id": 21,
               "title": "TD Physique S2",
               "type": "PDF",
-              "url": "/resources/L1/S2/physique/td.pdf",
+              "url": "https://pefguorhhtsjlabjwube.supabase.co/storage/v1/object/public/ressources/L1/S2/physique/td.pdf",
               "description": "Travaux dirigés de physique."
             }
           ]
@@ -200,14 +200,14 @@
               "id": 22,
               "title": "Cours Fonctions Numériques S2",
               "type": "PDF",
-              "url": "/resources/L1/S2/fonctions-numeriques/cours.pdf",
+              "url": "https://pefguorhhtsjlabjwube.supabase.co/storage/v1/object/public/ressources/L1/S2/fonctions-numeriques/cours.pdf",
               "description": "Étude des fonctions numériques."
             },
             {
               "id": 23,
               "title": "TD Fonctions Numériques S2",
               "type": "PDF",
-              "url": "/resources/L1/S2/fonctions-numeriques/td.pdf",
+              "url": "https://pefguorhhtsjlabjwube.supabase.co/storage/v1/object/public/ressources/L1/S2/fonctions-numeriques/td.pdf",
               "description": "Exercices sur les fonctions numériques."
             }
           ]
@@ -220,14 +220,14 @@
               "id": 24,
               "title": "Cours Probabilité et Statistique S2",
               "type": "PDF",
-              "url": "/resources/L1/S2/proba-stat/cours.pdf",
+              "url": "https://pefguorhhtsjlabjwube.supabase.co/storage/v1/object/public/ressources/L1/S2/proba-stat/cours.pdf",
               "description": "Approfondissement des probabilités et statistiques."
             },
             {
               "id": 25,
               "title": "TD Probabilité et Statistique S2",
               "type": "PDF",
-              "url": "/resources/L1/S2/proba-stat/td.pdf",
+              "url": "https://pefguorhhtsjlabjwube.supabase.co/storage/v1/object/public/ressources/L1/S2/proba-stat/td.pdf",
               "description": "Exercices de probabilités et statistiques."
             }
           ]
@@ -240,14 +240,14 @@
               "id": 26,
               "title": "Cours Informatique S2",
               "type": "PDF",
-              "url": "/resources/L1/S2/informatique/cours.pdf",
+              "url": "https://pefguorhhtsjlabjwube.supabase.co/storage/v1/object/public/ressources/L1/S2/informatique/cours.pdf",
               "description": "Introduction à l'informatique."
             },
             {
               "id": 27,
               "title": "TD Informatique S2",
               "type": "PDF",
-              "url": "/resources/L1/S2/informatique/td.pdf",
+              "url": "https://pefguorhhtsjlabjwube.supabase.co/storage/v1/object/public/ressources/L1/S2/informatique/td.pdf",
               "description": "Travaux dirigés d'informatique."
             }
           ]
@@ -260,14 +260,14 @@
               "id": 28,
               "title": "Cours Mécanique Générale S2",
               "type": "PDF",
-              "url": "/resources/L1/S2/mecanique-generale/cours.pdf",
+              "url": "https://pefguorhhtsjlabjwube.supabase.co/storage/v1/object/public/ressources/L1/S2/mecanique-generale/cours.pdf",
               "description": "Cours de mécanique générale du semestre 2."
             },
             {
               "id": 29,
               "title": "TD Mécanique Générale S2",
               "type": "PDF",
-              "url": "/resources/L1/S2/mecanique-generale/td.pdf",
+              "url": "https://pefguorhhtsjlabjwube.supabase.co/storage/v1/object/public/ressources/L1/S2/mecanique-generale/td.pdf",
               "description": "Travaux dirigés de mécanique générale."
             }
           ]
@@ -280,14 +280,14 @@
               "id": 30,
               "title": "Cours Algèbre S2",
               "type": "PDF",
-              "url": "/resources/L1/S2/algebre/cours.pdf",
+              "url": "https://pefguorhhtsjlabjwube.supabase.co/storage/v1/object/public/ressources/L1/S2/algebre/cours.pdf",
               "description": "Cours d'algèbre du semestre 2."
             },
             {
               "id": 31,
               "title": "TD Algèbre S2",
               "type": "PDF",
-              "url": "/resources/L1/S2/algebre/td.pdf",
+              "url": "https://pefguorhhtsjlabjwube.supabase.co/storage/v1/object/public/ressources/L1/S2/algebre/td.pdf",
               "description": "Travaux dirigés d'algèbre."
             }
           ]

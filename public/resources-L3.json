@@ -18,7 +18,13 @@
               "id": "algebre-appliquee",
               "name": "Algèbre Appliquée",
               "resources": [
-                { "id": 1, "title": "Algèbre L3", "type": "Cours", "url": "/ressources/l3/math_fonda/S5/algebre/algebre_l3.pdf", "description": "Cours d'algèbre L3." }
+                {
+                  "id": 1,
+                  "title": "Algèbre L3",
+                  "type": "Cours",
+                  "url": "https://pefguorhhtsjlabjwube.supabase.co/storage/v1/object/public/ressources/l3/math_fonda/S5/algebre/algebre_l3.pdf",
+                  "description": "Cours d'algèbre L3."
+                }
               ]
             },
             {
@@ -47,12 +53,36 @@
           "id": "S6",
           "name": "Semestre 6",
           "subjects": [
-            { "id": "topologie-generale",              "name": "Topologie Générale et Espace Fonctionnel",                     "resources": [] },
-            { "id": "integration-lp",                  "name": "Intégration (Espace Lᵖ et Représentation)",                    "resources": [] },
-            { "id": "eq-differentielles",              "name": "Équations Différentielles",                                    "resources": [] },
-            { "id": "methode-iterative-elements-finis","name": "Méthode Itérative et Introduction aux Éléments Finis",         "resources": [] },
-            { "id": "modules-algebres-graduees",       "name": "Modules et Algèbres Graduées",                                 "resources": [] },
-            { "id": "geo-affine-projective-s6",        "name": "Géométries Affines et Projectives",                            "resources": [] }
+            {
+              "id": "topologie-generale",
+              "name": "Topologie Générale et Espace Fonctionnel",
+              "resources": []
+            },
+            {
+              "id": "integration-lp",
+              "name": "Intégration (Espace Lᵖ et Représentation)",
+              "resources": []
+            },
+            {
+              "id": "eq-differentielles",
+              "name": "Équations Différentielles",
+              "resources": []
+            },
+            {
+              "id": "methode-iterative-elements-finis",
+              "name": "Méthode Itérative et Introduction aux Éléments Finis",
+              "resources": []
+            },
+            {
+              "id": "modules-algebres-graduees",
+              "name": "Modules et Algèbres Graduées",
+              "resources": []
+            },
+            {
+              "id": "geo-affine-projective-s6",
+              "name": "Géométries Affines et Projectives",
+              "resources": []
+            }
           ]
         }
       ]
@@ -69,30 +99,102 @@
               "id": "probabilite",
               "name": "Probabilité",
               "resources": [
-                { "id": 1, "title": "Exercices Probabilité et Statistique",  "type": "TD",     "url": "/ressources/l3/math_appli/S5/proba/exercice-de-probabilite-et-statistique.pdf", "description": "Recueil d'exercices de probabilité et statistique." },
-                { "id": 2, "title": "TD 1 Probabilités",                     "type": "TD",     "url": "/ressources/l3/math_appli/S5/proba/TD1-PROBA.pdf",                              "description": "Série 1 de TD de probabilités." },
-                { "id": 3, "title": "TD Probabilités",                       "type": "TD",     "url": "/ressources/l3/math_appli/S5/proba/TD_proba.pdf",                               "description": "Travaux dirigés de probabilités." },
-                { "id": 4, "title": "Examen Probabilités 2019-20",           "type": "Examen", "url": "/ressources/l3/math_appli/S5/proba/exam_19-20.jpg",                             "description": "Sujet d'examen de probabilités 2019-20." },
-                { "id": 5, "title": "Rattrapage Probabilités 2019-20",       "type": "Examen", "url": "/ressources/l3/math_appli/S5/proba/rattrapage_19-20.JPG",                       "description": "Sujet de rattrapage de probabilités 2019-20." }
+                {
+                  "id": 1,
+                  "title": "Exercices Probabilité et Statistique",
+                  "type": "TD",
+                  "url": "https://pefguorhhtsjlabjwube.supabase.co/storage/v1/object/public/ressources/l3/math_appli/S5/proba/exercice-de-probabilite-et-statistique.pdf",
+                  "description": "Recueil d'exercices de probabilité et statistique."
+                },
+                {
+                  "id": 2,
+                  "title": "TD 1 Probabilités",
+                  "type": "TD",
+                  "url": "https://pefguorhhtsjlabjwube.supabase.co/storage/v1/object/public/ressources/l3/math_appli/S5/proba/TD1-PROBA.pdf",
+                  "description": "Série 1 de TD de probabilités."
+                },
+                {
+                  "id": 3,
+                  "title": "TD Probabilités",
+                  "type": "TD",
+                  "url": "https://pefguorhhtsjlabjwube.supabase.co/storage/v1/object/public/ressources/l3/math_appli/S5/proba/TD_proba.pdf",
+                  "description": "Travaux dirigés de probabilités."
+                },
+                {
+                  "id": 4,
+                  "title": "Examen Probabilités 2019-20",
+                  "type": "Examen",
+                  "url": "https://pefguorhhtsjlabjwube.supabase.co/storage/v1/object/public/ressources/l3/math_appli/S5/proba/exam_19-20.jpg",
+                  "description": "Sujet d'examen de probabilités 2019-20."
+                },
+                {
+                  "id": 5,
+                  "title": "Rattrapage Probabilités 2019-20",
+                  "type": "Examen",
+                  "url": "https://pefguorhhtsjlabjwube.supabase.co/storage/v1/object/public/ressources/l3/math_appli/S5/proba/rattrapage_19-20.JPG",
+                  "description": "Sujet de rattrapage de probabilités 2019-20."
+                }
               ]
             },
             {
               "id": "optimisation-analyse-num",
               "name": "Optimisation et Analyse Numérique",
               "resources": [
-                { "id": 6, "title": "Descente de Gradient",   "type": "Cours", "url": "/ressources/l3/math_appli/S5/optimisation/05-descente.pdf",     "description": "Méthodes de descente de gradient." },
-                { "id": 7, "title": "Gradient Conjugué",      "type": "Cours", "url": "/ressources/l3/math_appli/S5/optimisation/07_conjgrad.pdf",     "description": "Méthode du gradient conjugué." },
-                { "id": 8, "title": "Convexité",              "type": "Cours", "url": "/ressources/l3/math_appli/S5/optimisation/convexite.pdf",       "description": "Introduction à la convexité." },
-                { "id": 9, "title": "Convexité — TESL",       "type": "Cours", "url": "/ressources/l3/math_appli/S5/optimisation/ConvexiteTESL.pdf",   "description": "Cours de convexité TESL." }
+                {
+                  "id": 6,
+                  "title": "Descente de Gradient",
+                  "type": "Cours",
+                  "url": "https://pefguorhhtsjlabjwube.supabase.co/storage/v1/object/public/ressources/l3/math_appli/S5/optimisation/05-descente.pdf",
+                  "description": "Méthodes de descente de gradient."
+                },
+                {
+                  "id": 7,
+                  "title": "Gradient Conjugué",
+                  "type": "Cours",
+                  "url": "https://pefguorhhtsjlabjwube.supabase.co/storage/v1/object/public/ressources/l3/math_appli/S5/optimisation/07_conjgrad.pdf",
+                  "description": "Méthode du gradient conjugué."
+                },
+                {
+                  "id": 8,
+                  "title": "Convexité",
+                  "type": "Cours",
+                  "url": "https://pefguorhhtsjlabjwube.supabase.co/storage/v1/object/public/ressources/l3/math_appli/S5/optimisation/convexite.pdf",
+                  "description": "Introduction à la convexité."
+                },
+                {
+                  "id": 9,
+                  "title": "Convexité — TESL",
+                  "type": "Cours",
+                  "url": "https://pefguorhhtsjlabjwube.supabase.co/storage/v1/object/public/ressources/l3/math_appli/S5/optimisation/ConvexiteTESL.pdf",
+                  "description": "Cours de convexité TESL."
+                }
               ]
             },
             {
               "id": "mecanique-lagrange",
               "name": "Mécanique de Lagrange",
               "resources": [
-                { "id": 10, "title": "Mécanique — Chapitre 1",                      "type": "Cours", "url": "/ressources/l3/math_appli/S5/meca/mecanique_chap1.pdf",                              "description": "Mécanique analytique, chapitre 1." },
-                { "id": 11, "title": "Mécanique — Chapitre 2",                      "type": "Cours", "url": "/ressources/l3/math_appli/S5/meca/mecanique_chap2.pdf",                              "description": "Mécanique analytique, chapitre 2." },
-                { "id": 12, "title": "Exercices Mécanique de Lagrange et Hamilton", "type": "TD",    "url": "/ressources/l3/math_appli/S5/meca/Exercice_Mecanique_de_Lagrange_et_Hamilton.pdf",   "description": "Exercices de mécanique de Lagrange et Hamilton." }
+                {
+                  "id": 10,
+                  "title": "Mécanique — Chapitre 1",
+                  "type": "Cours",
+                  "url": "https://pefguorhhtsjlabjwube.supabase.co/storage/v1/object/public/ressources/l3/math_appli/S5/meca/mecanique_chap1.pdf",
+                  "description": "Mécanique analytique, chapitre 1."
+                },
+                {
+                  "id": 11,
+                  "title": "Mécanique — Chapitre 2",
+                  "type": "Cours",
+                  "url": "https://pefguorhhtsjlabjwube.supabase.co/storage/v1/object/public/ressources/l3/math_appli/S5/meca/mecanique_chap2.pdf",
+                  "description": "Mécanique analytique, chapitre 2."
+                },
+                {
+                  "id": 12,
+                  "title": "Exercices Mécanique de Lagrange et Hamilton",
+                  "type": "TD",
+                  "url": "https://pefguorhhtsjlabjwube.supabase.co/storage/v1/object/public/ressources/l3/math_appli/S5/meca/Exercice_Mecanique_de_Lagrange_et_Hamilton.pdf",
+                  "description": "Exercices de mécanique de Lagrange et Hamilton."
+                }
               ]
             },
             {
@@ -109,31 +211,109 @@
               "id": "geo-affine-projective",
               "name": "Géométrie Affine et Projective",
               "resources": [
-                { "id": 13, "title": "Cours Géométrie Affine 2021",      "type": "Cours", "url": "/ressources/l3/math_appli/S5/geom/COURS-DE-GEOM-AFFINE_2021.pdf",   "description": "Cours de géométrie affine 2021." },
-                { "id": 14, "title": "Géométrie Affine",                 "type": "Cours", "url": "/ressources/l3/math_appli/S5/geom/GeometrieAffine.pdf",              "description": "Cours de géométrie affine." },
-                { "id": 15, "title": "Géométrie Projective S5 2024",    "type": "Cours", "url": "/ressources/l3/math_appli/S5/geom/GEOM_PROJECTIVE_S5_2024.pdf",       "description": "Cours de géométrie projective S5, 2024." }
+                {
+                  "id": 13,
+                  "title": "Cours Géométrie Affine 2021",
+                  "type": "Cours",
+                  "url": "https://pefguorhhtsjlabjwube.supabase.co/storage/v1/object/public/ressources/l3/math_appli/S5/geom/COURS-DE-GEOM-AFFINE_2021.pdf",
+                  "description": "Cours de géométrie affine 2021."
+                },
+                {
+                  "id": 14,
+                  "title": "Géométrie Affine",
+                  "type": "Cours",
+                  "url": "https://pefguorhhtsjlabjwube.supabase.co/storage/v1/object/public/ressources/l3/math_appli/S5/geom/GeometrieAffine.pdf",
+                  "description": "Cours de géométrie affine."
+                },
+                {
+                  "id": 15,
+                  "title": "Géométrie Projective S5 2024",
+                  "type": "Cours",
+                  "url": "https://pefguorhhtsjlabjwube.supabase.co/storage/v1/object/public/ressources/l3/math_appli/S5/geom/GEOM_PROJECTIVE_S5_2024.pdf",
+                  "description": "Cours de géométrie projective S5, 2024."
+                }
               ]
             },
             {
               "id": "differentiabilite-banach",
               "name": "Différentiabilité dans un Banach — Application",
               "resources": [
-                { "id": 16, "title": "Calcul Différentiel — Cours et Exercices Corrigés", "type": "Cours", "url": "/ressources/l3/math_appli/S5/Banach/Calcul_differentiel_Cours_et_exercices_corriges.pdf", "description": "Cours de calcul différentiel avec exercices corrigés." },
-                { "id": 17, "title": "Cours de Calcul Différentiel — Henri Cartan",       "type": "Cours", "url": "/ressources/l3/math_appli/S5/Banach/Cours_de_calcul_differentiel-Henri_Cartan.pdf",        "description": "Référence classique de calcul différentiel par Henri Cartan." },
-                { "id": 18, "title": "Différentiabilité",                                 "type": "Cours", "url": "/ressources/l3/math_appli/S5/Banach/diffenrentiabilite.pdf",                               "description": "Cours de différentiabilité dans un Banach." }
+                {
+                  "id": 16,
+                  "title": "Calcul Différentiel — Cours et Exercices Corrigés",
+                  "type": "Cours",
+                  "url": "https://pefguorhhtsjlabjwube.supabase.co/storage/v1/object/public/ressources/l3/math_appli/S5/Banach/Calcul_differentiel_Cours_et_exercices_corriges.pdf",
+                  "description": "Cours de calcul différentiel avec exercices corrigés."
+                },
+                {
+                  "id": 17,
+                  "title": "Cours de Calcul Différentiel — Henri Cartan",
+                  "type": "Cours",
+                  "url": "https://pefguorhhtsjlabjwube.supabase.co/storage/v1/object/public/ressources/l3/math_appli/S5/Banach/Cours_de_calcul_differentiel-Henri_Cartan.pdf",
+                  "description": "Référence classique de calcul différentiel par Henri Cartan."
+                },
+                {
+                  "id": 18,
+                  "title": "Différentiabilité",
+                  "type": "Cours",
+                  "url": "https://pefguorhhtsjlabjwube.supabase.co/storage/v1/object/public/ressources/l3/math_appli/S5/Banach/diffenrentiabilite.pdf",
+                  "description": "Cours de différentiabilité dans un Banach."
+                }
               ]
             },
             {
               "id": "mesure-integration",
               "name": "Mesure et Intégration",
               "resources": [
-                { "id": 19, "title": "Cours Mesure et Intégration",          "type": "Cours", "url": "/ressources/l3/math_appli/S5/mesure/cours_mesure_integration.pdf",                               "description": "Cours de mesure et intégration." },
-                { "id": 20, "title": "Mesure et Intégration L3",             "type": "Cours", "url": "/ressources/l3/math_appli/S5/mesure/Mesure_et_Intégration_L3.pdf",                               "description": "Cours complet de mesure et intégration L3." },
-                { "id": 21, "title": "Mesure Intégration — Fascicule 1",     "type": "Cours", "url": "/ressources/l3/math_appli/S5/mesure/MesureIntegration-1.pdf",                                    "description": "Premier fascicule de mesure et intégration." },
-                { "id": 22, "title": "Exercices et Devoirs Corrigés 2",      "type": "TD",    "url": "/ressources/l3/math_appli/S5/mesure/mesure_integration_exercices_et_devoirs_corriges2.pdf",       "description": "Exercices et devoirs corrigés de mesure." },
-                { "id": 23, "title": "TD Corrigé Mesures",                   "type": "TD",    "url": "/ressources/l3/math_appli/S5/mesure/TD_corrige_Mesures.pdf",                                    "description": "TD corrigés de mesure." },
-                { "id": 24, "title": "Envoi 1 — Corrigés",                   "type": "TD",    "url": "/ressources/l3/math_appli/S5/mesure/envoi1-corriges.pdf",                                       "description": "Corrigés du premier envoi." },
-                { "id": 25, "title": "Exercices Mesure",                     "type": "TD",    "url": "/ressources/l3/math_appli/S5/mesure/exo_mesure.pdf",                                            "description": "Exercices de mesure et intégration." }
+                {
+                  "id": 19,
+                  "title": "Cours Mesure et Intégration",
+                  "type": "Cours",
+                  "url": "https://pefguorhhtsjlabjwube.supabase.co/storage/v1/object/public/ressources/l3/math_appli/S5/mesure/cours_mesure_integration.pdf",
+                  "description": "Cours de mesure et intégration."
+                },
+                {
+                  "id": 20,
+                  "title": "Mesure et Intégration L3",
+                  "type": "Cours",
+                  "url": "https://pefguorhhtsjlabjwube.supabase.co/storage/v1/object/public/ressources/l3/math_appli/S5/mesure/Mesure_et_Integration_L3.pdf",
+                  "description": "Cours complet de mesure et intégration L3."
+                },
+                {
+                  "id": 21,
+                  "title": "Mesure Intégration — Fascicule 1",
+                  "type": "Cours",
+                  "url": "https://pefguorhhtsjlabjwube.supabase.co/storage/v1/object/public/ressources/l3/math_appli/S5/mesure/MesureIntegration-1.pdf",
+                  "description": "Premier fascicule de mesure et intégration."
+                },
+                {
+                  "id": 22,
+                  "title": "Exercices et Devoirs Corrigés 2",
+                  "type": "TD",
+                  "url": "https://pefguorhhtsjlabjwube.supabase.co/storage/v1/object/public/ressources/l3/math_appli/S5/mesure/mesure_integration_exercices_et_devoirs_corriges2.pdf",
+                  "description": "Exercices et devoirs corrigés de mesure."
+                },
+                {
+                  "id": 23,
+                  "title": "TD Corrigé Mesures",
+                  "type": "TD",
+                  "url": "https://pefguorhhtsjlabjwube.supabase.co/storage/v1/object/public/ressources/l3/math_appli/S5/mesure/TD_corrige_Mesures.pdf",
+                  "description": "TD corrigés de mesure."
+                },
+                {
+                  "id": 24,
+                  "title": "Envoi 1 — Corrigés",
+                  "type": "TD",
+                  "url": "https://pefguorhhtsjlabjwube.supabase.co/storage/v1/object/public/ressources/l3/math_appli/S5/mesure/envoi1-corriges.pdf",
+                  "description": "Corrigés du premier envoi."
+                },
+                {
+                  "id": 25,
+                  "title": "Exercices Mesure",
+                  "type": "TD",
+                  "url": "https://pefguorhhtsjlabjwube.supabase.co/storage/v1/object/public/ressources/l3/math_appli/S5/mesure/exo_mesure.pdf",
+                  "description": "Exercices de mesure et intégration."
+                }
               ]
             }
           ]
@@ -151,27 +331,81 @@
               "id": "integration-lp",
               "name": "Intégration (Espace Lᵖ et Représentation)",
               "resources": [
-                { "id": 26, "title": "Mesure et Intégration L3", "type": "Cours", "url": "/ressources/l3/math_appli/S6/integration/Mesure-et-Integration_L3.pdf", "description": "Cours de mesure et intégration, espaces Lᵖ." },
-                { "id": 27, "title": "Fiche d'Intégration",      "type": "TD",    "url": "/ressources/l3/math_appli/S6/integration/fic00146.pdf",                  "description": "Fiche d'exercices d'intégration." }
+                {
+                  "id": 26,
+                  "title": "Mesure et Intégration L3",
+                  "type": "Cours",
+                  "url": "https://pefguorhhtsjlabjwube.supabase.co/storage/v1/object/public/ressources/l3/math_appli/S6/integration/Mesure-et-Integration_L3.pdf",
+                  "description": "Cours de mesure et intégration, espaces Lᵖ."
+                },
+                {
+                  "id": 27,
+                  "title": "Fiche d'Intégration",
+                  "type": "TD",
+                  "url": "https://pefguorhhtsjlabjwube.supabase.co/storage/v1/object/public/ressources/l3/math_appli/S6/integration/fic00146.pdf",
+                  "description": "Fiche d'exercices d'intégration."
+                }
               ]
             },
             {
               "id": "eq-differentielles",
               "name": "Équations Différentielles",
               "resources": [
-                { "id": 28, "title": "Chapitre Équations Différentielles",   "type": "Cours", "url": "/ressources/l3/math_appli/S6/equadiff/ch_equadiff.pdf",                      "description": "Cours d'équations différentielles." },
-                { "id": 29, "title": "Fiche Équations Différentielles",      "type": "TD",    "url": "/ressources/l3/math_appli/S6/equadiff/fic00165.pdf",                         "description": "Fiche d'exercices d'équations différentielles." },
-                { "id": 30, "title": "Solution TD 4",                        "type": "TD",    "url": "/ressources/l3/math_appli/S6/equadiff/sol_TD4.pdf",                          "description": "Solutions du TD 4 d'équations différentielles." },
-                { "id": 31, "title": "Devoir 3 MVA013 — Corrigé",            "type": "TD",    "url": "/ressources/l3/math_appli/S6/equadiff/Devoir3_MVA013_cor_cle845e45.pdf",     "description": "Corrigé du devoir 3 d'équations différentielles." }
+                {
+                  "id": 28,
+                  "title": "Chapitre Équations Différentielles",
+                  "type": "Cours",
+                  "url": "https://pefguorhhtsjlabjwube.supabase.co/storage/v1/object/public/ressources/l3/math_appli/S6/equadiff/ch_equadiff.pdf",
+                  "description": "Cours d'équations différentielles."
+                },
+                {
+                  "id": 29,
+                  "title": "Fiche Équations Différentielles",
+                  "type": "TD",
+                  "url": "https://pefguorhhtsjlabjwube.supabase.co/storage/v1/object/public/ressources/l3/math_appli/S6/equadiff/fic00165.pdf",
+                  "description": "Fiche d'exercices d'équations différentielles."
+                },
+                {
+                  "id": 30,
+                  "title": "Solution TD 4",
+                  "type": "TD",
+                  "url": "https://pefguorhhtsjlabjwube.supabase.co/storage/v1/object/public/ressources/l3/math_appli/S6/equadiff/sol_TD4.pdf",
+                  "description": "Solutions du TD 4 d'équations différentielles."
+                },
+                {
+                  "id": 31,
+                  "title": "Devoir 3 MVA013 — Corrigé",
+                  "type": "TD",
+                  "url": "https://pefguorhhtsjlabjwube.supabase.co/storage/v1/object/public/ressources/l3/math_appli/S6/equadiff/Devoir3_MVA013_cor_cle845e45.pdf",
+                  "description": "Corrigé du devoir 3 d'équations différentielles."
+                }
               ]
             },
             {
               "id": "statistique",
               "name": "Statistique",
               "resources": [
-                { "id": 32, "title": "Statistiques L3",         "type": "Cours", "url": "/ressources/l3/math_appli/S6/statistique/stats_L3.pdf",   "description": "Cours de statistiques L3." },
-                { "id": 33, "title": "PC5 Statistique",         "type": "TD",    "url": "/ressources/l3/math_appli/S6/statistique/PC5.pdf",         "description": "TD de statistique, PC5." },
-                { "id": 34, "title": "TD 3 Statistique (Mag)",  "type": "TD",    "url": "/ressources/l3/math_appli/S6/statistique/TD_3_Mag.pdf",    "description": "TD 3 de statistique." }
+                {
+                  "id": 32,
+                  "title": "Statistiques L3",
+                  "type": "Cours",
+                  "url": "https://pefguorhhtsjlabjwube.supabase.co/storage/v1/object/public/ressources/l3/math_appli/S6/statistique/stats_L3.pdf",
+                  "description": "Cours de statistiques L3."
+                },
+                {
+                  "id": 33,
+                  "title": "PC5 Statistique",
+                  "type": "TD",
+                  "url": "https://pefguorhhtsjlabjwube.supabase.co/storage/v1/object/public/ressources/l3/math_appli/S6/statistique/PC5.pdf",
+                  "description": "TD de statistique, PC5."
+                },
+                {
+                  "id": 34,
+                  "title": "TD 3 Statistique (Mag)",
+                  "type": "TD",
+                  "url": "https://pefguorhhtsjlabjwube.supabase.co/storage/v1/object/public/ressources/l3/math_appli/S6/statistique/TD_3_Mag.pdf",
+                  "description": "TD 3 de statistique."
+                }
               ]
             },
             {
@@ -183,10 +417,34 @@
               "id": "mecanique-hamilton",
               "name": "Mécanique de Hamilton et Applications",
               "resources": [
-                { "id": 35, "title": "Mécanique Analytique",                        "type": "Cours", "url": "/ressources/l3/math_appli/S6/mecanique/MecaniqueAnalytique.pdf",                            "description": "Cours de mécanique analytique (Hamilton)." },
-                { "id": 36, "title": "Exercices Mécanique de Lagrange et Hamilton", "type": "TD",    "url": "/ressources/l3/math_appli/S6/mecanique/Exercice_Mecanique_de_Lagrange_et_Hamilton.pdf",      "description": "Exercices de mécanique de Lagrange et Hamilton." },
-                { "id": 37, "title": "Exercices Mécanique",                         "type": "TD",    "url": "/ressources/l3/math_appli/S6/mecanique/mecanique_exo.pdf",                                   "description": "Recueil d'exercices de mécanique." },
-                { "id": 38, "title": "Système de Coordonnées",                      "type": "Cours", "url": "/ressources/l3/math_appli/S6/mecanique/Systeme_coordonnees.pdf",                             "description": "Systèmes de coordonnées pour la mécanique." }
+                {
+                  "id": 35,
+                  "title": "Mécanique Analytique",
+                  "type": "Cours",
+                  "url": "https://pefguorhhtsjlabjwube.supabase.co/storage/v1/object/public/ressources/l3/math_appli/S6/mecanique/MecaniqueAnalytique.pdf",
+                  "description": "Cours de mécanique analytique (Hamilton)."
+                },
+                {
+                  "id": 36,
+                  "title": "Exercices Mécanique de Lagrange et Hamilton",
+                  "type": "TD",
+                  "url": "https://pefguorhhtsjlabjwube.supabase.co/storage/v1/object/public/ressources/l3/math_appli/S6/mecanique/Exercice_Mecanique_de_Lagrange_et_Hamilton.pdf",
+                  "description": "Exercices de mécanique de Lagrange et Hamilton."
+                },
+                {
+                  "id": 37,
+                  "title": "Exercices Mécanique",
+                  "type": "TD",
+                  "url": "https://pefguorhhtsjlabjwube.supabase.co/storage/v1/object/public/ressources/l3/math_appli/S6/mecanique/mecanique_exo.pdf",
+                  "description": "Recueil d'exercices de mécanique."
+                },
+                {
+                  "id": 38,
+                  "title": "Système de Coordonnées",
+                  "type": "Cours",
+                  "url": "https://pefguorhhtsjlabjwube.supabase.co/storage/v1/object/public/ressources/l3/math_appli/S6/mecanique/Systeme_coordonnees.pdf",
+                  "description": "Systèmes de coordonnées pour la mécanique."
+                }
               ]
             },
             {
@@ -215,45 +473,135 @@
               "id": "analyse-reelle",
               "name": "Analyse Réelle",
               "resources": [
-                { "id": 1, "title": "Cours Analyse Réelle S5", "type": "Cours", "url": "/ressources/l3/paac/s5/analyse_reelle/cours_analyse_reelleS5.pdf", "description": "Cours d'analyse réelle S5." }
+                {
+                  "id": 1,
+                  "title": "Cours Analyse Réelle S5",
+                  "type": "Cours",
+                  "url": "https://pefguorhhtsjlabjwube.supabase.co/storage/v1/object/public/ressources/l3/paac/s5/analyse_reelle/cours_analyse_reelleS5.pdf",
+                  "description": "Cours d'analyse réelle S5."
+                }
               ]
             },
             {
               "id": "algebre-algorithmique",
               "name": "Algèbre Algorithmique",
               "resources": [
-                { "id": 2, "title": "Cours — Les Algorithmes d'Euclide", "type": "Cours", "url": "/ressources/l3/paac/s5/algebre/Cours_LES-ALGO-EUCLIDE.pdf", "description": "Algorithmes d'Euclide et algèbre algorithmique." },
-                { "id": 3, "title": "TD 1 PAAC",         "type": "TD", "url": "/ressources/l3/paac/s5/algebre/PAAC-TD1.pdf",       "description": "TD 1 d'algèbre algorithmique PAAC." },
-                { "id": 4, "title": "TD 2 PAAC",         "type": "TD", "url": "/ressources/l3/paac/s5/algebre/PAAC-TD2.pdf",       "description": "TD 2 d'algèbre algorithmique PAAC." },
-                { "id": 5, "title": "TD 3 PAAC",         "type": "TD", "url": "/ressources/l3/paac/s5/algebre/PAAC-TD3.pdf",       "description": "TD 3 d'algèbre algorithmique PAAC." },
-                { "id": 6, "title": "Solution TD 2 PAAC","type": "TD", "url": "/ressources/l3/paac/s5/algebre/PAAC-SOL-TD2.pdf",   "description": "Corrigé du TD 2 PAAC." },
-                { "id": 7, "title": "Solution TD 3 PAAC","type": "TD", "url": "/ressources/l3/paac/s5/algebre/PAAC-SOL-TD3.pdf",   "description": "Corrigé du TD 3 PAAC." }
+                {
+                  "id": 2,
+                  "title": "Cours — Les Algorithmes d'Euclide",
+                  "type": "Cours",
+                  "url": "https://pefguorhhtsjlabjwube.supabase.co/storage/v1/object/public/ressources/l3/paac/s5/algebre/Cours_LES-ALGO-EUCLIDE.pdf",
+                  "description": "Algorithmes d'Euclide et algèbre algorithmique."
+                },
+                {
+                  "id": 3,
+                  "title": "TD 1 PAAC",
+                  "type": "TD",
+                  "url": "https://pefguorhhtsjlabjwube.supabase.co/storage/v1/object/public/ressources/l3/paac/s5/algebre/PAAC-TD1.pdf",
+                  "description": "TD 1 d'algèbre algorithmique PAAC."
+                },
+                {
+                  "id": 4,
+                  "title": "TD 2 PAAC",
+                  "type": "TD",
+                  "url": "https://pefguorhhtsjlabjwube.supabase.co/storage/v1/object/public/ressources/l3/paac/s5/algebre/PAAC-TD2.pdf",
+                  "description": "TD 2 d'algèbre algorithmique PAAC."
+                },
+                {
+                  "id": 5,
+                  "title": "TD 3 PAAC",
+                  "type": "TD",
+                  "url": "https://pefguorhhtsjlabjwube.supabase.co/storage/v1/object/public/ressources/l3/paac/s5/algebre/PAAC-TD3.pdf",
+                  "description": "TD 3 d'algèbre algorithmique PAAC."
+                },
+                {
+                  "id": 6,
+                  "title": "Solution TD 2 PAAC",
+                  "type": "TD",
+                  "url": "https://pefguorhhtsjlabjwube.supabase.co/storage/v1/object/public/ressources/l3/paac/s5/algebre/PAAC-SOL-TD2.pdf",
+                  "description": "Corrigé du TD 2 PAAC."
+                },
+                {
+                  "id": 7,
+                  "title": "Solution TD 3 PAAC",
+                  "type": "TD",
+                  "url": "https://pefguorhhtsjlabjwube.supabase.co/storage/v1/object/public/ressources/l3/paac/s5/algebre/PAAC-SOL-TD3.pdf",
+                  "description": "Corrigé du TD 3 PAAC."
+                }
               ]
             },
             {
               "id": "probabilite",
               "name": "Probabilité",
               "resources": [
-                { "id": 8,  "title": "Probabilités PAAC",                          "type": "Cours", "url": "/ressources/l3/paac/s5/proba/PROBASPAAC.pdf",                          "description": "Cours de probabilités PAAC." },
-                { "id": 9,  "title": "Polycopié Probabilités & Statistiques",      "type": "Cours", "url": "/ressources/l3/paac/s5/proba/poly-proba_stat.pdf",                     "description": "Polycopié de probabilités et statistiques." },
-                { "id": 10, "title": "Aide-mémoire Probabilités & Stats",          "type": "Cours", "url": "/ressources/l3/paac/s5/proba/aide_memoire_proba_stats.pdf",            "description": "Aide-mémoire de probabilités et statistiques." },
-                { "id": 11, "title": "Exercices Probabilité L3 — JF Delmas",      "type": "TD",    "url": "/ressources/l3/paac/s5/proba/Probabiliite-L3-JF-Delmas-Exercices.pdf", "description": "Exercices de probabilité L3 par JF Delmas." }
+                {
+                  "id": 8,
+                  "title": "Probabilités PAAC",
+                  "type": "Cours",
+                  "url": "https://pefguorhhtsjlabjwube.supabase.co/storage/v1/object/public/ressources/l3/paac/s5/proba/PROBASPAAC.pdf",
+                  "description": "Cours de probabilités PAAC."
+                },
+                {
+                  "id": 9,
+                  "title": "Polycopié Probabilités & Statistiques",
+                  "type": "Cours",
+                  "url": "https://pefguorhhtsjlabjwube.supabase.co/storage/v1/object/public/ressources/l3/paac/s5/proba/poly-proba_stat.pdf",
+                  "description": "Polycopié de probabilités et statistiques."
+                },
+                {
+                  "id": 10,
+                  "title": "Aide-mémoire Probabilités & Stats",
+                  "type": "Cours",
+                  "url": "https://pefguorhhtsjlabjwube.supabase.co/storage/v1/object/public/ressources/l3/paac/s5/proba/aide_memoire_proba_stats.pdf",
+                  "description": "Aide-mémoire de probabilités et statistiques."
+                },
+                {
+                  "id": 11,
+                  "title": "Exercices Probabilité L3 — JF Delmas",
+                  "type": "TD",
+                  "url": "https://pefguorhhtsjlabjwube.supabase.co/storage/v1/object/public/ressources/l3/paac/s5/proba/Probabiliite-L3-JF-Delmas-Exercices.pdf",
+                  "description": "Exercices de probabilité L3 par JF Delmas."
+                }
               ]
             },
             {
               "id": "integration",
               "name": "Intégration",
               "resources": [
-                { "id": 12, "title": "TD Intégration 2023-24", "type": "TD", "url": "/ressources/l3/paac/s5/integration/TD-INTEGRATION-2023-24.pdf", "description": "TD d'intégration 2023-24." }
+                {
+                  "id": 12,
+                  "title": "TD Intégration 2023-24",
+                  "type": "TD",
+                  "url": "https://pefguorhhtsjlabjwube.supabase.co/storage/v1/object/public/ressources/l3/paac/s5/integration/TD-INTEGRATION-2023-24.pdf",
+                  "description": "TD d'intégration 2023-24."
+                }
               ]
             },
             {
               "id": "methode-numerique",
               "name": "Méthode Numérique",
               "resources": [
-                { "id": 13, "title": "Cours Méthode Numérique",                "type": "Cours", "url": "/ressources/l3/paac/s5/method_num/cours-methode.pdf",                          "description": "Cours de méthodes numériques." },
-                { "id": 14, "title": "Chapitre 2 — Cours, TD et Corrigé",      "type": "Cours", "url": "/ressources/l3/paac/s5/method_num/Chapitre-2_Cours-TD-CorrigeTD.pdf",          "description": "Chapitre 2 avec cours, TD et corrigé." },
-                { "id": 15, "title": "TD 2 Méthode Numérique — Correction 2024","type": "TD",    "url": "/ressources/l3/paac/s5/method_num/TD2-CORRECTION-Methode-Num-2024.pdf",        "description": "Correction du TD 2 de méthodes numériques 2024." }
+                {
+                  "id": 13,
+                  "title": "Cours Méthode Numérique",
+                  "type": "Cours",
+                  "url": "https://pefguorhhtsjlabjwube.supabase.co/storage/v1/object/public/ressources/l3/paac/s5/method_num/cours-methode.pdf",
+                  "description": "Cours de méthodes numériques."
+                },
+                {
+                  "id": 14,
+                  "title": "Chapitre 2 — Cours, TD et Corrigé",
+                  "type": "Cours",
+                  "url": "https://pefguorhhtsjlabjwube.supabase.co/storage/v1/object/public/ressources/l3/paac/s5/method_num/Chapitre-2_Cours-TD-CorrigeTD.pdf",
+                  "description": "Chapitre 2 avec cours, TD et corrigé."
+                },
+                {
+                  "id": 15,
+                  "title": "TD 2 Méthode Numérique — Correction 2024",
+                  "type": "TD",
+                  "url": "https://pefguorhhtsjlabjwube.supabase.co/storage/v1/object/public/ressources/l3/paac/s5/method_num/TD2-CORRECTION-Methode-Num-2024.pdf",
+                  "description": "Correction du TD 2 de méthodes numériques 2024."
+                }
               ]
             }
           ]
@@ -266,42 +614,114 @@
               "id": "analyse-complexe",
               "name": "Analyse Complexe",
               "resources": [
-                { "id": 16, "title": "Analyse Complexe", "type": "Cours", "url": "/ressources/l3/paac/s6/analyse_complexe/analyse-complexe-pdflatex.pdf", "description": "Cours complet d'analyse complexe." }
+                {
+                  "id": 16,
+                  "title": "Analyse Complexe",
+                  "type": "Cours",
+                  "url": "https://pefguorhhtsjlabjwube.supabase.co/storage/v1/object/public/ressources/l3/paac/s6/analyse_complexe/analyse-complexe-pdflatex.pdf",
+                  "description": "Cours complet d'analyse complexe."
+                }
               ]
             },
             {
               "id": "algebre-algorithmique",
               "name": "Algèbre Algorithmique",
               "resources": [
-                { "id": 17, "title": "Algèbre Algorithmique — Chapitres IV–V–VI", "type": "Cours",  "url": "/ressources/l3/paac/s6/algebre/ALGEBRE-ALGO-chap-IV-V-VI.pdf",          "description": "Cours d'algèbre algorithmique, chapitres IV à VI." },
-                { "id": 18, "title": "Solutions TD 4",                            "type": "TD",     "url": "/ressources/l3/paac/s6/algebre/SOLUTIONS-TD-4.pdf",                     "description": "Corrigé du TD 4 d'algèbre algorithmique." },
-                { "id": 19, "title": "Examen Normal 2021-22",                     "type": "Examen", "url": "/ressources/l3/paac/s6/algebre/2-SEM-EXAM-NORMALE-2021-2022.pdf",        "description": "Sujet d'examen normal 2021-22." },
-                { "id": 20, "title": "Examen Normal 2022-23",                     "type": "Examen", "url": "/ressources/l3/paac/s6/algebre/2-SEM-EXAM-NORMALE-2022-2023.pdf",        "description": "Sujet d'examen normal 2022-23." },
-                { "id": 21, "title": "Examen Rattrapage 2021-22",                 "type": "Examen", "url": "/ressources/l3/paac/s6/algebre/2-SEM-EXAM-RATTRAPAGE-2021-2022.pdf",     "description": "Sujet de rattrapage 2021-22." },
-                { "id": 22, "title": "Examen Rattrapage 2022-23",                 "type": "Examen", "url": "/ressources/l3/paac/s6/algebre/2-SEM-EXAM-RATTRAPAGE-2022-2023.pdf",     "description": "Sujet de rattrapage 2022-23." }
+                {
+                  "id": 17,
+                  "title": "Algèbre Algorithmique — Chapitres IV–V–VI",
+                  "type": "Cours",
+                  "url": "https://pefguorhhtsjlabjwube.supabase.co/storage/v1/object/public/ressources/l3/paac/s6/algebre/ALGEBRE-ALGO-chap-IV-V-VI.pdf",
+                  "description": "Cours d'algèbre algorithmique, chapitres IV à VI."
+                },
+                {
+                  "id": 18,
+                  "title": "Solutions TD 4",
+                  "type": "TD",
+                  "url": "https://pefguorhhtsjlabjwube.supabase.co/storage/v1/object/public/ressources/l3/paac/s6/algebre/SOLUTIONS-TD-4.pdf",
+                  "description": "Corrigé du TD 4 d'algèbre algorithmique."
+                },
+                {
+                  "id": 19,
+                  "title": "Examen Normal 2021-22",
+                  "type": "Examen",
+                  "url": "https://pefguorhhtsjlabjwube.supabase.co/storage/v1/object/public/ressources/l3/paac/s6/algebre/2-SEM-EXAM-NORMALE-2021-2022.pdf",
+                  "description": "Sujet d'examen normal 2021-22."
+                },
+                {
+                  "id": 20,
+                  "title": "Examen Normal 2022-23",
+                  "type": "Examen",
+                  "url": "https://pefguorhhtsjlabjwube.supabase.co/storage/v1/object/public/ressources/l3/paac/s6/algebre/2-SEM-EXAM-NORMALE-2022-2023.pdf",
+                  "description": "Sujet d'examen normal 2022-23."
+                },
+                {
+                  "id": 21,
+                  "title": "Examen Rattrapage 2021-22",
+                  "type": "Examen",
+                  "url": "https://pefguorhhtsjlabjwube.supabase.co/storage/v1/object/public/ressources/l3/paac/s6/algebre/2-SEM-EXAM-RATTRAPAGE-2021-2022.pdf",
+                  "description": "Sujet de rattrapage 2021-22."
+                },
+                {
+                  "id": 22,
+                  "title": "Examen Rattrapage 2022-23",
+                  "type": "Examen",
+                  "url": "https://pefguorhhtsjlabjwube.supabase.co/storage/v1/object/public/ressources/l3/paac/s6/algebre/2-SEM-EXAM-RATTRAPAGE-2022-2023.pdf",
+                  "description": "Sujet de rattrapage 2022-23."
+                }
               ]
             },
             {
               "id": "calcul-differentiel",
               "name": "Calcul Différentiel",
               "resources": [
-                { "id": 23, "title": "Cours Calcul Différentiel", "type": "Cours", "url": "/ressources/l3/paac/s6/calcul_diff/cours-calcul_differentielle.pdf", "description": "Cours de calcul différentiel S6." },
-                { "id": 24, "title": "TD Calcul Différentiel",    "type": "TD",    "url": "/ressources/l3/paac/s6/calcul_diff/td-calcul_differentielle.pdf",     "description": "TD de calcul différentiel S6." }
+                {
+                  "id": 23,
+                  "title": "Cours Calcul Différentiel",
+                  "type": "Cours",
+                  "url": "https://pefguorhhtsjlabjwube.supabase.co/storage/v1/object/public/ressources/l3/paac/s6/calcul_diff/cours-calcul_differentielle.pdf",
+                  "description": "Cours de calcul différentiel S6."
+                },
+                {
+                  "id": 24,
+                  "title": "TD Calcul Différentiel",
+                  "type": "TD",
+                  "url": "https://pefguorhhtsjlabjwube.supabase.co/storage/v1/object/public/ressources/l3/paac/s6/calcul_diff/td-calcul_differentielle.pdf",
+                  "description": "TD de calcul différentiel S6."
+                }
               ]
             },
             {
               "id": "statistique",
               "name": "Statistique",
               "resources": [
-                { "id": 25, "title": "Polycopié Statistiques Mathématiques L3", "type": "Cours", "url": "/ressources/l3/paac/s6/statistique/Poly-L3-StatMath.pdf", "description": "Polycopié de statistiques mathématiques L3." }
+                {
+                  "id": 25,
+                  "title": "Polycopié Statistiques Mathématiques L3",
+                  "type": "Cours",
+                  "url": "https://pefguorhhtsjlabjwube.supabase.co/storage/v1/object/public/ressources/l3/paac/s6/statistique/Poly-L3-StatMath.pdf",
+                  "description": "Polycopié de statistiques mathématiques L3."
+                }
               ]
             },
             {
               "id": "methode-numerique",
               "name": "Méthode Numérique",
               "resources": [
-                { "id": 26, "title": "Cours Méthode Numérique S6 PAAC", "type": "Cours", "url": "/ressources/l3/paac/s6/method_num/Cours_Methode_Num-S6-PACC.pdf", "description": "Cours de méthodes numériques S6 PAAC." },
-                { "id": 27, "title": "Tutoriel Sage 9.6",                "type": "Cours", "url": "/ressources/l3/paac/s6/method_num/sage-9.6_tutorial.pdf",          "description": "Tutoriel du logiciel de calcul formel Sage 9.6." }
+                {
+                  "id": 26,
+                  "title": "Cours Méthode Numérique S6 PAAC",
+                  "type": "Cours",
+                  "url": "https://pefguorhhtsjlabjwube.supabase.co/storage/v1/object/public/ressources/l3/paac/s6/method_num/Cours_Methode_Num-S6-PACC.pdf",
+                  "description": "Cours de méthodes numériques S6 PAAC."
+                },
+                {
+                  "id": 27,
+                  "title": "Tutoriel Sage 9.6",
+                  "type": "Cours",
+                  "url": "https://pefguorhhtsjlabjwube.supabase.co/storage/v1/object/public/ressources/l3/paac/s6/method_num/sage-9.6_tutorial.pdf",
+                  "description": "Tutoriel du logiciel de calcul formel Sage 9.6."
+                }
               ]
             }
           ]
