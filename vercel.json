@@ -1,8 +1,16 @@
 {
   "rewrites": [
+    { "source": "/(.*)", "destination": "/index.html" }
+  ],
+  "headers": [
     {
+<<<<<<< HEAD
       "source": "/((?!ressources/).*)",
       "destination": "/index.html"
+=======
+      "source": "/ressources/(.*)",
+      "headers": [{ "key": "Content-Type", "value": "application/pdf" }]
+>>>>>>> 0ec424d (vercel fix)
     }
   ]
 }
