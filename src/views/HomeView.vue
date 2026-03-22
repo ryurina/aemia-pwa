@@ -128,7 +128,7 @@
             <span class="hero-title-rule"></span>
             <span class="hero-title-sub">
               Association des Étudiants en<br>
-              Mathématiques &amp; Informatique
+              Mathématiques &amp; Informatique d'Antananarivo
             </span>
           </h1>
 
@@ -181,29 +181,23 @@
 
       <div class="mt-16">
         <h2 class="heading-2 text-center mb-12">Nos Missions</h2>
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
           <div class="card">
-            <h3 class="heading-3 mb-3">🤝 Inclusion</h3>
+            <h3 class="heading-3 mb-3">🤝 Regrouper</h3>
             <p class="text-muted-foreground">
-              Regrouper les étudiants de la Mention Mathématiques et Informatique au sein d'une organisation inclusive, sans discrimination.
+              Les étudiants de la Mention dans une seule organisation qui les représente sans discrimination.
             </p>
           </div>
           <div class="card">
-            <h3 class="heading-3 mb-3">💡 Bien-être</h3>
+            <h3 class="heading-3 mb-3">💡 Assurer</h3>
             <p class="text-muted-foreground">
-              Assurer le bien-être physique, moral, intellectuel, social, économique et académique de nos membres.
+              Le bien-être physique, moral, intellectuel, social, économique et académique de ses membres.
             </p>
           </div>
           <div class="card">
-            <h3 class="heading-3 mb-3">🎯 Activités</h3>
+            <h3 class="heading-3 mb-3">🎯 Organiser</h3>
             <p class="text-muted-foreground">
-              Organiser des activités variées favorisant l'esprit de groupe et la cohésion entre les étudiants.
-            </p>
-          </div>
-          <div class="card">
-            <h3 class="heading-3 mb-3">📢 Représentation</h3>
-            <p class="text-muted-foreground">
-              Représenter nos membres auprès des différentes instances universitaires.
+              Des activités diverses susceptibles de favoriser l'esprit de groupe.
             </p>
           </div>
         </div>
