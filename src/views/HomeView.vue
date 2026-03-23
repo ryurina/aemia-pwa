@@ -1,5 +1,5 @@
 <script setup>
-//
+import { RouterLink } from 'vue-router'
 </script>
 
 <template>
@@ -204,6 +204,58 @@
       </div>
     </div>
     </div>
+
+    <!-- ─── ACCÈS RAPIDE AUX RESSOURCES ─────────────────────────────────── -->
+    <div class="section bg-muted/40">
+    <div class="container-custom">
+      <div class="max-w-3xl mx-auto text-center mb-10">
+        <h2 class="heading-2 mb-3">Ressources pédagogiques</h2>
+        <p class="text-muted-foreground">
+          Accédez directement aux cours, TD et examens de votre niveau.
+        </p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-5 max-w-3xl mx-auto">
+
+        <!-- L1 -->
+        <RouterLink to="/ressources/L1" class="resources-card resources-card--blue">
+          <div class="resources-card-level">L1</div>
+          <div class="resources-card-body">
+            <p class="resources-card-title">Licence 1</p>
+            <p class="resources-card-sub">Algèbre · Analyse · Physique · NTIC</p>
+          </div>
+          <svg class="resources-card-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+          </svg>
+        </RouterLink>
+
+        <!-- L2 -->
+        <RouterLink to="/ressources/L2" class="resources-card resources-card--green">
+          <div class="resources-card-level">L2</div>
+          <div class="resources-card-body">
+            <p class="resources-card-title">Licence 2</p>
+            <p class="resources-card-sub">Topologie · Probabilités · Mécanique</p>
+          </div>
+          <svg class="resources-card-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+          </svg>
+        </RouterLink>
+
+        <!-- L3 -->
+        <RouterLink to="/ressources/L3" class="resources-card resources-card--purple">
+          <div class="resources-card-level">L3</div>
+          <div class="resources-card-body">
+            <p class="resources-card-title">Licence 3</p>
+            <p class="resources-card-sub">MF · MA · PAAC</p>
+          </div>
+          <svg class="resources-card-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+          </svg>
+        </RouterLink>
+
+      </div>
+    </div>
+    </div>
+
   </div>
 </template>
 
@@ -445,4 +497,84 @@
   0%, 100% { transform: rotate(45deg) translateY(0);   opacity: 0.45; }
   50%       { transform: rotate(45deg) translateY(5px); opacity: 0.9; }
 }
+
+/* ═══════════════════════════════════════════════════════
+   RESOURCES QUICK ACCESS
+═══════════════════════════════════════════════════════ */
+.resources-card {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.25rem 1.4rem;
+  border-radius: 12px;
+  border: 2px solid transparent;
+  background: var(--card);
+  text-decoration: none;
+  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+}
+.resources-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+}
+.resources-card-level {
+  font-family: 'Georgia', serif;
+  font-size: 1.6rem;
+  font-weight: 700;
+  width: 3rem;
+  height: 3rem;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.resources-card-body { flex: 1; }
+.resources-card-title {
+  font-weight: 700;
+  font-size: 0.95rem;
+  margin-bottom: 2px;
+}
+.resources-card-sub {
+  font-size: 0.75rem;
+  opacity: 0.65;
+}
+.resources-card-arrow {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  opacity: 0.4;
+  transition: transform 0.18s ease, opacity 0.18s ease;
+}
+.resources-card:hover .resources-card-arrow {
+  transform: translateX(4px);
+  opacity: 0.8;
+}
+
+.resources-card--blue  { border-color: #bfdbfe; }
+.resources-card--blue:hover { border-color: #3b82f6; }
+.resources-card--blue .resources-card-level  { background: #eff6ff; color: #2563eb; }
+.resources-card--blue .resources-card-title  { color: #1d4ed8; }
+.resources-card--blue .resources-card-arrow  { color: #3b82f6; }
+
+.resources-card--green { border-color: #bbf7d0; }
+.resources-card--green:hover { border-color: #22c55e; }
+.resources-card--green .resources-card-level { background: #f0fdf4; color: #16a34a; }
+.resources-card--green .resources-card-title { color: #15803d; }
+.resources-card--green .resources-card-arrow { color: #22c55e; }
+
+.resources-card--purple { border-color: #e9d5ff; }
+.resources-card--purple:hover { border-color: #a855f7; }
+.resources-card--purple .resources-card-level { background: #faf5ff; color: #7c3aed; }
+.resources-card--purple .resources-card-title { color: #6d28d9; }
+.resources-card--purple .resources-card-arrow { color: #a855f7; }
+
+:global(.dark) .resources-card--blue  { border-color: #1e3a5f; }
+:global(.dark) .resources-card--blue .resources-card-level  { background: #1e3a5f; color: #93c5fd; }
+:global(.dark) .resources-card--blue .resources-card-title  { color: #93c5fd; }
+:global(.dark) .resources-card--green { border-color: #14532d; }
+:global(.dark) .resources-card--green .resources-card-level { background: #14532d; color: #86efac; }
+:global(.dark) .resources-card--green .resources-card-title { color: #86efac; }
+:global(.dark) .resources-card--purple { border-color: #3b0764; }
+:global(.dark) .resources-card--purple .resources-card-level { background: #3b0764; color: #d8b4fe; }
+:global(.dark) .resources-card--purple .resources-card-title { color: #d8b4fe; }
 </style>
