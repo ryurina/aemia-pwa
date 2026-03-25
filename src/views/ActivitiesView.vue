@@ -56,6 +56,15 @@ const gradients = [
   'linear-gradient(135deg,#4338ca,#0a1628)',
   'linear-gradient(135deg,#0369a1,#0a1628)',
 ]
+
+/* ─── Year filter ─────────────────────────────────────── */
+const selectedYear = ref('all')
+const years = ['all', 2026, 2025, 2024, 2023, 2022, 2021, 2020, 2019, 2018, 2017, 2016, 2015, 2014, 2013]
+
+const filteredActivities = computed(() => {
+  if (selectedYear.value === 'all') return activities.value
+  return activities.value.filter(a => a.year === selectedYear.value)
+})
 </script>
 
 <template>
@@ -153,12 +162,29 @@ const gradients = [
               <h2 class="archive-title">Archives des événements</h2>
               <p class="archive-sub">Revivez tous les moments forts de l'AEMIA</p>
             </div>
-            <span class="archive-badge">{{ activities.length }} événements</span>
+            <span class="archive-badge">{{ filteredActivities.length }} événements</span>
+          </div>
+
+          <!-- Year filter -->
+          <div class="flex flex-wrap gap-2 mb-8">
+            <button
+              v-for="year in years"
+              :key="year"
+              @click="selectedYear = year"
+              :class="[
+                'px-3 py-1.5 rounded-lg text-sm font-semibold transition-all border',
+                selectedYear === year
+                  ? 'bg-primary-600 text-white border-primary-600 shadow-md'
+                  : 'bg-card border-border text-muted-foreground hover:text-foreground hover:bg-muted'
+              ]"
+            >
+              {{ year === 'all' ? 'Toutes' : year }}
+            </button>
           </div>
 
           <div class="cards-grid">
             <RouterLink
-              v-for="(act, i) in activities"
+              v-for="(act, i) in filteredActivities"
               :key="act.id"
               :to="`/activites/${act.id}`"
               class="a-card"
