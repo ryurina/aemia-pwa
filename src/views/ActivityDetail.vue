@@ -4,18 +4,37 @@ import { useRoute, RouterLink } from 'vue-router'
 
 const route = useRoute()
 
+const SUPABASE_URL = import.meta.env.VITE_SUPABASE_URL
+const SUPABASE_KEY = import.meta.env.VITE_SUPABASE_ANON_KEY
+
 /* ─── Data fetch ─────────────────────────────────────── */
 const allActivities = ref([])
 const loading = ref(true)
 const error = ref(null)
 
+const mapActivity = (a) => ({
+  ...a,
+  coverImage:      a.cover_image,
+  longDescription: a.long_description,
+  photoCount:      a.photo_count,
+})
+
 const fetchData = async () => {
   loading.value = true
   error.value = null
   try {
-    const res = await fetch('/activities.json')
+    const res = await fetch(
+      `${SUPABASE_URL}/rest/v1/activities?order=year.desc,id.desc`,
+      {
+        headers: {
+          'apikey': SUPABASE_KEY,
+          'Authorization': `Bearer ${SUPABASE_KEY}`,
+        }
+      }
+    )
     if (!res.ok) throw new Error(`HTTP ${res.status}`)
-    allActivities.value = await res.json()
+    const data = await res.json()
+    allActivities.value = data.map(mapActivity)
   } catch (e) {
     error.value = 'Impossible de charger les données.'
     console.error(e)
