@@ -177,6 +177,7 @@ const router = createRouter({
         requiresAdmin: true,
       },
     },
+    { path: '/admin/activites', component: () => import('@/views/AdminActivities.vue') }
   ],
   scrollBehavior(to, from, savedPosition) {
     if (savedPosition) {

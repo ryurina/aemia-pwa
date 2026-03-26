@@ -1,5 +1,27 @@
 <script setup>
 import { RouterLink } from 'vue-router'
+import { ref, onMounted, onUnmounted } from 'vue'
+
+const missions = [
+  'Nous sommes une Association engagée à représenter, soutenir et accompagner les étudiants de la Mention Mathématiques et Informatique de l\'Université d\'Antananarivo.',
+  'Nous sommes là pour coopérer activement avec la Mention Mathématiques et Informatique.',
+  'Nous sommes engagés à promouvoir les mathématiques et leur importance dans la communauté.',
+]
+
+const currentMission = ref(0)
+const visible = ref(true)
+let interval = null
+
+const rotateMission = () => {
+  visible.value = false
+  setTimeout(() => {
+    currentMission.value = (currentMission.value + 1) % missions.length
+    visible.value = true
+  }, 400)
+}
+
+onMounted(() => { interval = setInterval(rotateMission, 4000) })
+onUnmounted(() => clearInterval(interval))
 
 const stats = [
   { value: '700+', label: 'Étudiants membres' },
@@ -169,10 +191,23 @@ const team = [
           <h1 class="about-hero-title">
             AEMIA : Une communauté,<br>une vision
           </h1>
-          <p class="about-hero-sub">
-            Nous sommes engagés à promouvoir les mathématiques<br>
-            et leur importance dans la communauté.
-          </p>
+          <div class="about-hero-sub-wrap">
+            <transition name="mission-fade" mode="out-in">
+              <p :key="currentMission" class="about-hero-sub">
+                {{ missions[currentMission] }}
+              </p>
+            </transition>
+            <!-- Dots indicator -->
+            <div class="about-hero-dots">
+              <button
+                v-for="(_, i) in missions"
+                :key="i"
+                @click="currentMission = i; visible = true"
+                :class="['about-hero-dot', { active: currentMission === i }]"
+                :aria-label="`Mission ${i + 1}`"
+              ></button>
+            </div>
+          </div>
         </div>
       </div>
 
@@ -357,6 +392,47 @@ const team = [
   font-size: 1.05rem;
   line-height: 1.75;
   color: rgba(186,219,255,0.65);
+  min-height: 3.5rem;
+}
+
+.about-hero-sub-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+/* Dots */
+.about-hero-dots {
+  display: flex;
+  gap: 6px;
+}
+.about-hero-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: rgba(186,219,255,0.25);
+  border: none;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.3s;
+  padding: 0;
+}
+.about-hero-dot.active {
+  background: rgba(186,219,255,0.85);
+  transform: scale(1.3);
+}
+
+/* Fade transition */
+.mission-fade-enter-active,
+.mission-fade-leave-active {
+  transition: opacity 0.35s ease, transform 0.35s ease;
+}
+.mission-fade-enter-from {
+  opacity: 0;
+  transform: translateY(8px);
+}
+.mission-fade-leave-to {
+  opacity: 0;
+  transform: translateY(-8px);
 }
 
 /* Scroll hint */
